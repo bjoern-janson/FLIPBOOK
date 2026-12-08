@@ -1,0 +1,69 @@
+{
+  "cases": 1032,
+  "exhaustive_five_vertex": 1024,
+  "agreement": 1032,
+  "one_read_feasible": 1030,
+  "two_read_feasible": 1032,
+  "five_vertex_one_read_feasible": 1023,
+  "five_vertex_two_read_feasible": 1024,
+  "pairwise_all_distinguishable": 1032,
+  "first_mismatch": null,
+  "fano": [
+    {
+      "id": "fano",
+      "nae": false,
+      "one": false,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-0",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-1",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-2",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-3",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-4",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-5",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    },
+    {
+      "id": "fano-minus-6",
+      "nae": true,
+      "one": true,
+      "two": true,
+      "pairs": true
+    }
+  ]
+}
