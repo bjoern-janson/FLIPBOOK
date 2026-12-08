@@ -1,0 +1,549 @@
+{
+  "total": 56931,
+  "expected_yes": 53979,
+  "expected_no": 2952,
+  "old_resolved": 28717,
+  "old_unresolved": 28214,
+  "resolved": 38485,
+  "unresolved": 18446,
+  "newly_resolved": 9768,
+  "new_yes": 9178,
+  "new_no": 590,
+  "old_resolved_lost": 0,
+  "wrong": 0,
+  "invalid_lifts": 0,
+  "subdivision_checks": 38215,
+  "subdivision_disagreements": 0,
+  "subdivision_invalid_lifts": 0,
+  "singleton_rejections": 270,
+  "reduced_matchable": 38215,
+  "resolved_yes": 37548,
+  "resolved_no": 937,
+  "fixtures_with_tautology": 20780,
+  "fixtures_with_dedup": 11988,
+  "cohorts": {
+    "4": {
+      "formulas": 16,
+      "cases": 1296,
+      "old_resolved": 1284,
+      "resolved": 1296,
+      "newly_resolved": 12,
+      "unresolved": 0
+    },
+    "5": {
+      "formulas": 1024,
+      "cases": 52224,
+      "old_resolved": 26338,
+      "resolved": 34518,
+      "newly_resolved": 8180,
+      "unresolved": 17706
+    },
+    "7": {
+      "formulas": 9,
+      "cases": 3411,
+      "old_resolved": 1095,
+      "resolved": 2671,
+      "newly_resolved": 1576,
+      "unresolved": 740
+    }
+  },
+  "foils": {
+    "k4_pairs": [
+      {
+        "ports": [
+          0,
+          1
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      },
+      {
+        "ports": [
+          0,
+          2
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      },
+      {
+        "ports": [
+          0,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      },
+      {
+        "ports": [
+          1,
+          2
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      },
+      {
+        "ports": [
+          1,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      },
+      {
+        "ports": [
+          2,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 2,
+            "dupes": 0
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "valid": true,
+            "subdivision": "yes",
+            "subValid": true,
+            "taut": 0,
+            "dupes": 1
+          }
+        ]
+      }
+    ],
+    "k4_triple": [
+      {
+        "bits": "000",
+        "exact": false,
+        "decision": "no",
+        "reason": "singleton",
+        "valid": null,
+        "subdivision": null,
+        "subValid": null,
+        "taut": 0,
+        "dupes": 2
+      },
+      {
+        "bits": "001",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "010",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "011",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "100",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "101",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "110",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 3,
+        "dupes": 0
+      },
+      {
+        "bits": "111",
+        "exact": false,
+        "decision": "no",
+        "reason": "singleton",
+        "valid": null,
+        "subdivision": null,
+        "subValid": null,
+        "taut": 0,
+        "dupes": 2
+      }
+    ],
+    "eq_pair": [
+      {
+        "bits": "00",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 0,
+        "dupes": 0
+      },
+      {
+        "bits": "01",
+        "exact": false,
+        "decision": "no",
+        "reason": "cycle",
+        "valid": null,
+        "subdivision": "no",
+        "subValid": null,
+        "taut": 0,
+        "dupes": 0
+      },
+      {
+        "bits": "10",
+        "exact": false,
+        "decision": "no",
+        "reason": "cycle",
+        "valid": null,
+        "subdivision": "no",
+        "subValid": null,
+        "taut": 0,
+        "dupes": 0
+      },
+      {
+        "bits": "11",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 0,
+        "dupes": 0
+      }
+    ],
+    "neq_pair": [
+      {
+        "bits": "00",
+        "exact": false,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "valid": null,
+        "subdivision": null,
+        "subValid": null,
+        "taut": 0,
+        "dupes": 0
+      },
+      {
+        "bits": "01",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 2,
+        "dupes": 0
+      },
+      {
+        "bits": "10",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "valid": true,
+        "subdivision": "yes",
+        "subValid": true,
+        "taut": 2,
+        "dupes": 0
+      },
+      {
+        "bits": "11",
+        "exact": false,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "valid": null,
+        "subdivision": null,
+        "subValid": null,
+        "taut": 0,
+        "dupes": 0
+      }
+    ]
+  },
+  "first_mismatch": null
+}
