@@ -1,0 +1,28 @@
+# FB-011 — First executable hybrid solver, matched ablation
+
+Frozen 2026-12-08 before code execution. Source: FB-008 (articulation gluing), FB-010 (signed contraction and parity cycles), FB-004 (matching/owner graph). This is an engineering calibration, not an unrestricted polynomial algorithm or novelty claim.
+
+## Arms
+
+A: ordinary deterministic NAE DPLL on original positive triples with prescribed pins. Incident-clause propagation: if all assigned literals agree and only one is unassigned, force it opposite; a monochromatic complete clause rejects. Choose unassigned variable with most occurrences in unresolved clauses (tie by ID), branch 0 then 1. Unpinned formulas may fix one occurring variable to 0 by complement symmetry. No clause learning.
+
+B: exact signed pin substitution and binary parity closure, canonical duplicate and tautology removal, primal biconnected block decomposition, then the same DPLL per block with complement-symmetric witness gluing. A binary NAE clause is an XOR relation and can be contracted by ordinary parity union-find; repeat simplification until no new union. Preserve every original variable via the lift map. No extra pins or observation.
+
+C: B plus bounded local matching and signed-cycle shortcut before DPLL on each block. A clause-covering matching reduces a block to FB-010's owner graph. A terminal nontrivial SCC needs a simple cycle with XOR of required endpoint differences zero. If fully checked, the cycle criterion decides exactly and reverse traversal constructs a witness. Enumerate simple cycles only within a charged attempt allowance, then use the identical DPLL fallback if the matching fails or the attempt exhausts its local allowance. Do not treat a failed certificate or cutoff as unsatisfiability. No polynomial RST implementation is claimed.
+
+All arms share a deterministic 120,000-unit cap per fixture, from input validation through witness verification. For C, each matching/cycle attempt receives at most min(4,096, floor(remaining/4)) additional units; consumed work is not refunded. If exhausted, fall back; if overall budget exhausted return UNKNOWN. Charge a consistent event proxy: literal/arc inspections, variable and adjacency initialization/scans, assignments/undo, union-find steps, matching visits, traversal, cycle-path visits, copies/output verification, sorting comparisons or explicit bounded-arity normalization. Record phase counters and total. This proxy is not machine instructions, wall-clock time, or a proof of asymptotic speed. Do not compare only winning cases, ignore construction, or count skipped operations as saved runtime. Report all-cap outcomes and paired total/median ratios on both-resolved cases. The controls are ordinary DPLL variants, not a modern CDCL solver.
+
+## Frozen fixtures
+
+Positive NAE-3, zero-based distinct indices, explicit n and optional unique absolute pins. All deterministic PRNG draws seeded 20261208 (LCG; use a high-bit scaled draw).
+- 128 held-out small: n=8,10,12,14, 32 each; clause counts floor(n*r) for r=0.75,1,1.5,2 in cycling order; alternate unplanted/planted in blocks of four; pin counts 0,1,2,3 varying by index independently of density. Uniform sample distinct triples, planted triples must cross alternating hidden coloring, planted pins consistent. Exact independent truth-table verdict for all; planted assignment never given to solver.
+- 64 held-out medium: n=24,48, 32 each with same density, planting and pin rules. Validate explicit planted witnesses independently. Other medium cases have unknown ground truth unless independently solved; compare resolved arms and verify all positive witnesses. No claim independent proof for every medium negative.
+- Designed calibration: K4 stars, chains and a Fano-contaminated star with k=8,32,128 balanced blocks; known exact verdict from block construction. Fano ring positive and Fano-attached negative for ring lengths 12,64,256; known explicit witness/obstruction. Full Fano; its edge-deleted equality module and Fano-derived inequality module with all four assignments to the designated two portals; two-portal incompatible union. Literal exhaustive truth-table check for every such case with n<=14. 
+- Four FB-003 occurrence-copy gadget compilations of full Fano (no), Fano-minus-edge (yes), all five-vertex triples (no), and all five-vertex triples crossing 3+2 partition (yes). Known verdict by previously proved compiler, not a newly exhaustive large original truth table.
+- Keep duplicate fixture labels separately, record generated clause sets/pins, known expected verdict and its basis, not just scores. No tuning on this cohort; any change gets an amendment and a new cohort.
+
+## Verification and defeats
+
+Every YES must lift to the full original input, including pins. Compare every resolved verdict to its known exact answer and all pairs of resolved arms. UNKNOWN is distinct. Record wrong decisions, invalid witnesses, cap exits, shortcut attempts/results/fallbacks, per-phase work, and full fixtures with source. If a mismatch arises stop interpretation, preserve evidence and diagnose. If C uses more work than B without useful additional coverage, do not recommend it by default. If B loses to A, record the preprocessing cost honestly. Improvement in certificate coverage is not execution speedup.
+
+Deliver a standalone small JavaScript/Node solver library and JSON CLI, with deterministic replay command, frozen data and raw results. Execute actual mathematical code in available environment; disclose whether Node wrapper separately executed. Check repository checkpoint after publication. No scheduler, other repository changes or H-RSI changes.
