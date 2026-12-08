@@ -188,8 +188,53 @@
     },
     {
       "id": "FB-011",
+      "status": "completed-hybrid-ablation",
+      "result": "investigations/FB-011/RESULT.md",
+      "solver": "solver/core.cjs",
+      "frozen_fixtures": 221,
+      "independent_literal": 139,
+      "known_reference": 189,
+      "unreferenced_medium": 32,
+      "arms": {
+        "A": {
+          "resolved": 211,
+          "unknown": 10,
+          "work": 1712435
+        },
+        "B": {
+          "resolved": 216,
+          "unknown": 5,
+          "work": 1535564
+        },
+        "C": {
+          "resolved": 217,
+          "unknown": 4,
+          "work": 1444260
+        }
+      },
+      "resolved_wrong": 0,
+      "invalid_witnesses": 0,
+      "paired_disagreements": 0,
+      "ablation": {
+        "C_over_A_both_resolved": 1.487669655663645,
+        "C_over_B_both_resolved": 1.023877575451813,
+        "C_additional_over_B": 1,
+        "B_additional_over_A": 5,
+        "C_over_A_all_caps": 0.8433955157422034,
+        "glued_resolved": {
+          "A": 4,
+          "B": 9,
+          "C": 9
+        }
+      },
+      "replay": "fresh execution of committed source and wrapper with in-memory Node import shim matched all three stored files byte-for-byte; actual Node CLI not separately executed",
+      "polynomial_even_cycle_backend": "known theorem; not implemented",
+      "default_arm": "A"
+    },
+    {
+      "id": "FB-012",
       "status": "proposed",
-      "question": "Build a small exact hybrid interface using signed contraction, complement-symmetric articulation decomposition and ordinary matching checks, with explicit unresolved labels and conventional bounded DPLL fallback. Freeze a mixed cohort containing held-out larger instances and adversarial residuals. Compare against conventional solver with equal budgets, separate preprocessing/decision/witness costs and distinguish certificate coverage from actual runtime. Prioritize whether a failed signed-quotient matching can be repaired through exact structure rather than adding artificial constraints."
+      "question": "Can demand-driven structural search retain the six additional capped resolutions without charging full preprocessing to easy instances? Freeze a new held-out mixed cohort and a fixed bounded A-prefix then conditional B/C fallback, charging all repeated work and verification. Compare equal-budget full A/B/C, prefix-restart A control, and cheap structural gate versus no gate. Require real gains over simple scheduling, not merely a predictor or retrospective oracle. Investigate conventional component decomposition and CDCL baselines before making practical speed claims."
     }
   ],
   "next_unreviewed_id": 4,
@@ -197,8 +242,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 8,
-    "last_result": "investigations/FB-010/RESULT.md",
-    "next": "FB-011"
+    "completed_turns": 9,
+    "last_result": "investigations/FB-011/RESULT.md",
+    "next": "FB-012"
   }
 }
