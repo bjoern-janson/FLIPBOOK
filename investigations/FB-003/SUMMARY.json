@@ -1,0 +1,146 @@
+{
+  "fixtures": 1032,
+  "gadget_assignments": 128,
+  "full_fano_satisfying_assignments": 0,
+  "terminal_extension_counts": {
+    "111": 5,
+    "000": 5
+  },
+  "structural_pass": 1032,
+  "input_yes": 1030,
+  "input_no": 2,
+  "lift_pass": 1030,
+  "generic_selected": 20,
+  "generic_agreement": 6,
+  "generic_unresolved": 14,
+  "generic_skipped": 1012,
+  "project_pass": 6,
+  "generic_yes": 6,
+  "generic_no": 0,
+  "max_degree": 4,
+  "max_compiled_vertices": 125,
+  "max_compiled_edges": 130,
+  "first_mismatch": null,
+  "selected": [
+    {
+      "id": "5:0",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 1
+    },
+    {
+      "id": "5:1",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 3
+    },
+    {
+      "id": "5:3",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 7
+    },
+    {
+      "id": "5:7",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 9
+    },
+    {
+      "id": "5:15",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 52
+    },
+    {
+      "id": "5:31",
+      "input": "yes",
+      "compiled": "yes",
+      "nodes": 252
+    },
+    {
+      "id": "5:63",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "5:127",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "5:255",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "5:511",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "5:1022",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "5:1023",
+      "input": "no",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano",
+      "input": "no",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-0",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-1",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-2",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-3",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-4",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-5",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    },
+    {
+      "id": "fano-minus-6",
+      "input": "yes",
+      "compiled": "unresolved",
+      "nodes": 1000
+    }
+  ]
+}
