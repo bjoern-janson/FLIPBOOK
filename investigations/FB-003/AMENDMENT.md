@@ -1,0 +1,5 @@
+# Execution amendment 1 (2026-12-08)
+
+The originally frozen full generic-solver batch hit the Code Mode execution timeout before returning any result or publishing a result commit. No solver verdict or count from that attempt is credited; partial progress was not returned. The proof and construction are unchanged.
+
+Before the replacement run, reduce the literal generic-solver comparison to 20 fixed inputs: five-vertex masks 0,1,3,7,15,31,63,127,255,511,1022,1023 in lexicographic triple order; full Fano and all seven edge deletions. Use at most 1,000 recursive nodes per input; unresolved is a distinct outcome. Retain all 1,032 original truth-table, compiler structure, reverse-map and positive-witness-lift checks, and all 128 gadget truth-table checks. Project every returned generic witness. Mark generic solver skipped on the other 1,012 inputs rather than crediting comparisons. This is a feasibility/resource amendment, not a result-dependent change to the mathematical claim. Preserve this alongside the original protocol.
