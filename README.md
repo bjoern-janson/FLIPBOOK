@@ -6,7 +6,17 @@ Research objective: search for a uniform deterministic polynomial-time algorithm
 
 Each numbered Hexcore study is a page. Flip its original question: what structural property makes an operation affordable, what would generalize that property, and what cost or assumption defeats the generalization? Recombine pages only when their resource models and semantics actually match.
 
-Source: [Hexcore at the frozen Study 3383 checkpoint](https://github.com/bjoern-janson/hexcore/tree/d41c487a34292313ca15a71100c0d4a99352a137/research/autonomous). FLIPBOOK is a separate public research program. No changes to Hexcore or personal H-RSI work.
+Source: [Hexcore at the frozen Study 3383 checkpoint](https://github.com/bjoern-janson/hexcore/tree/d41c487a34292313ca15a71100c0d4a99352a137/research/autonomous/). FLIPBOOK is a separate public research program. No changes to Hexcore or personal H-RSI work.
+
+## Current standing
+
+- **[3,383 indexed pages](corpus/README.md)** — every ID joined to its pinned experiment directory.
+- **[22 selectively reviewed and flipped pages](pages/README.md)** — original study README read, not complete independent replay.
+- **[FB-001](investigations/FB-001/RESULT.md)** — exact residual-conflict graph criterion; 53,248 graph/bank comparisons, all agree.
+- **[FB-002](investigations/FB-002/RESULT.md)** — overlapping triples restore NP-complete global compatibility despite a complete address bank and pairwise tractability; 1,032 exact comparisons agree. This defeats the proposed naive extension of FB-001, not P=NP.
+- **[Resume](RESUME.md)** · [structured state](state.json) — proposed next question, exact reviewed IDs and limitations.
+
+The two new investigations use deliberately simplified finite coding models. Each is mathematically related to established graph/hypergraph coloring and coding theory. No novelty or P versus NP breakthrough claimed. Native JavaScript computations ran and are archived; independently rerun the Node.js wrappers with `--check`.
 
 ## Scientific contract
 
@@ -17,8 +27,6 @@ Source: [Hexcore at the frozen Study 3383 checkpoint](https://github.com/bjoern-
 - Freeze assumptions and defeat criteria; preserve failures, source and verification commands. No parameter-sweep study inflation.
 - Prioritize definitions and reusable structural insights, but require proofs. Preserve separate decision, search, counting, optimization, and advice/query models.
 
-## Navigation
+## Method
 
-The initial corpus index, reviewed pages, and research records will be added to this repository. For resumption use the structured state when present. Source studies stay in Hexcore; link to immutable commits instead of duplicating evidence bundles.
-
-Status: initial charter. No P versus NP result claimed.
+The book is the archived experience; a flip is an evidence-grounded transformation of a question. Read the source, formulate an explicit mathematical correspondence, test the strongest conventional comparator, and record what the proposed flip retains, changes, or fails to transfer. Keep the original Hexcore evidence immutable and cite the pinned revision. Progress is an actual new theorem, reduction, obstruction, executable improvement, or justified elimination—not page count.

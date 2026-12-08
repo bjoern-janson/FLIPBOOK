@@ -1,0 +1,9 @@
+# Resume FLIPBOOK
+
+Start with [state.json](state.json), [reviewed pages](pages/README.md), and the [pinned corpus](corpus/README.md). No ongoing worker or automatic schedule is configured. Do not edit Hexcore or H-RSI.
+
+The first composition already yields a disciplined narrowing. FB-001 replaces residual pair conflicts with actual selectable reads; FB-002 proves a return of NP-hardness when overlapping modes have three candidates. The second does not refute P=NP; it refutes a proposed universal tractability inference.
+
+Next: FB-003 (proposed, not frozen). Ask whether tractability under composition can be obtained without changing the observation or output contract. Reconstruct known Boolean CSP tractability through closure/polymorphisms (Schaefer 1978, https://doi.org/10.1145/800133.804350), and standard bounded-width/decomposition algorithms; require an efficient way to recognize/construct any proposed structure. Examine source Study 004 onward in bounded chronological batches, and follow high-information cross-links to other pages. Prioritize a question with a plausible discriminating proof or falsifier over bulk paraphrase. Update the reviewed ID set only after reading the actual source study. A README review is not a full replay; preserve that distinction. Record negative results and retire duplicates. Before each new executable test, commit a frozen protocol, then store source, raw result, verification command and bounded interpretation in a separate result commit. Keep a single active investigation, no synthetic progress metrics and no autonomous continuation claimed.
+
+An unrestricted deterministic polynomial algorithm for an NP-complete problem would establish P=NP. A tractable promise family, a heuristic, a novel observation oracle, a physical operation that changes the cost model, or a finite test does not. Stop and record a route's defeat when the only gain is an unpriced resource or a known standard algorithm.

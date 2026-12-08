@@ -1,0 +1,501 @@
+id	path	tree_sha	ledger_line	title
+2501	research/autonomous/experiments/2501-native-development-service-export-dormant-invariant-discovery/	5c71136eb9f18019739e30c8cca4f0c06bad7f63	2865	Invariant acquisition after actual link change
+2502	research/autonomous/experiments/2502-native-development-service-export-dormant-cut-offset-rank/	e8f2c7d53ef860a92512017e0099e7f0cb8aca2e	2866	Joint cut-offset rank versus real access
+2503	research/autonomous/experiments/2503-native-development-service-export-dormant-meter-parity/	a385fa420055d7e44bbbaaf91f8823b3c586cc2b	2867	Work meter as cut receipt
+2504	research/autonomous/experiments/2504-native-development-service-export-dormant-meter-paired-reference/	32ff00a7da521c17afee0379973cab582eaac20e	2868	Paired actual work reference
+2505	research/autonomous/experiments/2505-native-development-service-export-dormant-retention-under-real-loss/	193622313d8b9c075927663f4a7f5372c7c72eb2	2869	Real leaky dormant loss
+2506	research/autonomous/experiments/2506-native-development-service-export-dormant-sustainable-retention/	ec42fb4a4bb735796835e74a2a218e5e4e4c4e32	2870	Sustainable leaky standby
+2507	research/autonomous/experiments/2507-native-development-service-export-dormant-separate-renewal-reserves/	3c167b320c64330133834de42001133a033f2e73	2871	Joint renewable write and effort
+2508	research/autonomous/experiments/2508-native-development-service-export-dormant-old-stroke-renewal/	1228553a0abf0c4c7927e25a7aac206d8fe409ac	2872	Renewal from actual compulsory visits
+2509	research/autonomous/experiments/2509-native-development-service-export-dormant-retention-request-menu/	f205441d88bb80ae41e745c8916c601e88d1cebe	2873	Future operation menu after leaky standby
+2510	research/autonomous/experiments/2510-native-development-service-export-dormant-read-renewal-composition/	65fbab34047bb88284c4509bd6ec42dff73e0e18	2874	Useful first read and later renewal
+2511	research/autonomous/experiments/2511-native-development-service-export-native-live-pebble-residual/	6af3077dea58e6ce341856360f87996814394357	2875	Live typed pebble residual menus
+2512	research/autonomous/experiments/2512-native-development-service-export-native-live-overwrite-residual/	291c26e79a636d79832eedfee51119dbf5546d43	2876	Live overwrite and residual inverse
+2513	research/autonomous/experiments/2513-native-development-service-export-native-live-residue-code/	c4f383314f2733a4a8601633043693c96e55f41d	2877	Live residue encoding
+2514	research/autonomous/experiments/2514-native-clean-live-pebble/	1df54feb700034dd206adbecd3166d4f7f02ce78	3056	Canonical evidence
+2515	research/autonomous/experiments/2515-native-output-as-workspace/	0bbdf6f6a242e99e60526d7643d950e7519159be	3057	Canonical evidence
+2516	research/autonomous/experiments/2516-native-independent-cleanup-bound/	27cbc9e23b6b7fcd87e5ca397611cbb0474d677a	3058	Canonical evidence
+2517	research/autonomous/experiments/2517-native-productive-constraint/	5cef2f9473e7736657d1a276c3be22227f0f11a1	3059	Canonical evidence
+2518	research/autonomous/experiments/2518-native-exclusive-return/	5fd8699892672a81f5c26b22438c9ae8b4a0e384	3060	Canonical evidence
+2519	research/autonomous/experiments/2519-native-deferred-destination/	78c5f2c3a5fdad99dd55f8848920fe3d50adfdee	3061	Canonical evidence
+2520	research/autonomous/experiments/2520-native-moving-report/	97a97f8e9928093fa7fc78696f3e70e0417e7bf2	3062	Canonical evidence
+2521	research/autonomous/experiments/2521-native-continuing-vacancy/	e7e37e4b7dc8c357f3cb7bba784b700b7a041123	3063	Canonical evidence
+2522	research/autonomous/experiments/2522-native-formed-clean-contact/	7dbb7dc916816833908d4a17347d5fc3d21d7dbf	3064	Canonical evidence
+2523	research/autonomous/experiments/2523-native-ordered-contact-composition/	c6da2fee8f729b827ad171b937a20218481d8f8d	3065	Canonical evidence
+2524	research/autonomous/experiments/2524-native-image-by-capacity/	495d4a295ddbc8e1ffacd7189c3a88ca1f9fd60a	3066	Canonical evidence
+2525	research/autonomous/experiments/2525-native-quotient-residual/	818807be88403e7e4f3ba9bdd8204cf8641070f5	3067	Canonical evidence
+2526	research/autonomous/experiments/2526-native-returned-partition/	49ea069a49b5b7909d1362c46224b95dbfb02d1c	3068	Canonical evidence
+2527	research/autonomous/experiments/2527-native-side-information-order/	10a43c7482b648d958b681db96ca20106bb1a26e	3069	Canonical evidence
+2528	research/autonomous/experiments/2528-native-resource-preserving-simulation/	55e5cda5df5009a19e5e8bcaa881798786c7fea2	3070	Canonical evidence
+2529	research/autonomous/experiments/2529-native-contingent-menu/	6c172fcac077d5ced78ee3e9104fe98b7e626fcb	3071	Canonical evidence
+2530	research/autonomous/experiments/2530-native-path-report-portfolio/	781f1ba7afb517521190884cfc2131a1520ddf3f	3072	Canonical evidence
+2531	research/autonomous/experiments/2531-native-formed-load-imprint/	d162bccf512cf04537cd8f5a150a27d5e4c4184e	3073	Canonical evidence
+2532	research/autonomous/experiments/2532-native-structural-negative-dependency/	9c46136526915f8e0a6201b700c7c02cffe6f5e0	3074	Canonical evidence
+2533	research/autonomous/experiments/2533-native-causal-notification-handoff/	50d2fe11d01bbd7d819315912fdfc4e2490518fa	3075	Canonical evidence
+2534	research/autonomous/experiments/2534-native-dormant-operation-debt/	4020704209ddae2e52db0ff4b0b455f694d1c795	3076	Canonical evidence
+2535	research/autonomous/experiments/2535-native-acknowledgment-conflicts/	91903c6d5ee61e19b87b819b4d7bed2e4f83eae2	3077	Canonical evidence
+2536	research/autonomous/experiments/2536-native-acknowledgment-live-variance/	8ab48db8490d30fe3c6ded91cce41b893aa7a000	3078	Canonical evidence
+2537	research/autonomous/experiments/2537-native-residual-factor/	7725282bfe964b9351d322716961c89b4ce3094e	3079	Canonical evidence
+2538	research/autonomous/experiments/2538-native-authenticated-factor-witness/	5fa40745d2fac286d85dc91a53af78a64277bd06	3080	Canonical evidence
+2539	research/autonomous/experiments/2539-native-joint-residual-actuation/	ec7c1105c79467a319ce8dc80613f1da19914f8a	3081	Canonical evidence
+2540	research/autonomous/experiments/2540-native-live-output-equivalence/	00a697e645311ef465ac54d2156d85123cc2c979	3082	Canonical evidence
+2541	research/autonomous/experiments/2541-native-safe-equivalence-formation/	5c25d36648d6a3e67039c0c6f6e8d337a32bd33d	3083	Canonical evidence
+2542	research/autonomous/experiments/2542-native-physical-refusal-envelope/	9eeb6ed0d8fefac9d6e76e58602c12cc29a1ffde	3084	Canonical evidence
+2543	research/autonomous/experiments/2543-native-actuation-observation-expressiveness/	6b1e502997c18182f042905a8cfebe926e3546c5	3085	Canonical evidence
+2544	research/autonomous/experiments/2544-native-staged-irreversibility/	f7e6ebab1bcba262d6542a813be5b6de81a14e6e	3086	Canonical evidence
+2545	research/autonomous/experiments/2545-native-output-fibre-preservation/	51cbb67e75aedf5a3b1847f6b4581df741eda8fe	3087	Canonical evidence
+2546	research/autonomous/experiments/2546-native-joint-clipped-retention/	23734a4ef6386c2eaf867b089f8bb140dbc6659e	3088	Canonical evidence
+2547	research/autonomous/experiments/2547-native-early-source-acquisition/	9b78dc9cbbc7764ac1eea11c490e7d2d6cb55cd1	3089	Canonical evidence
+2548	research/autonomous/experiments/2548-native-coupling-certification/	b1d5619c5f13f3b8e0efb45d0c0349690ee7df94	3090	Canonical evidence
+2549	research/autonomous/experiments/2549-native-guarded-source-inference/	918faada0850ec06a5dbc94702b82b846ff9b6eb	3091	Canonical evidence
+2550	research/autonomous/experiments/2550-native-late-context-portfolio/	140279676ca03a81417797550c34041bd1afad20	3092	Canonical evidence
+2551	research/autonomous/experiments/2551-native-passage-formed-authority/	0d1c6a9a30ec3af1b9222037c91461720e27e5a2	3093	Canonical evidence
+2552	research/autonomous/experiments/2552-native-route-freedom-authority/	9cff883b03479b5998269ac029f22cfb0b7a4cc5	3094	Canonical evidence
+2553	research/autonomous/experiments/2553-native-cut-residual-authority/	57710c3dcfcc0bb760d5c5783938b80379f73f7f	3095	Canonical evidence
+2554	research/autonomous/experiments/2554-native-mixed-return-authority/	db3bad25f37025fbed7df153cf04f617066ed2f8	3096	Canonical evidence
+2555	research/autonomous/experiments/2555-native-passage-reconfiguration-cost/	6654497619e91aa5c77501121f33ce759cd27764	3097	Canonical evidence
+2556	research/autonomous/experiments/2556-native-useful-connector-work/	b44bdc6a978c6c753d283b2d2c805240bd8432f3	3098	Canonical evidence
+2557	research/autonomous/experiments/2557-native-two-body-passage-formation/	d8ee103f97ec843e6e8d30afb8bcc271e0cbe564	3099	Canonical evidence
+2558	research/autonomous/experiments/2558-native-minimal-passing-berth/	6ee1a7cfa28c3379e6f54fbc1f5eed7a0d598eec	3100	Canonical evidence
+2559	research/autonomous/experiments/2559-native-unordered-passage-completeness/	2fe586a817ca4efee31d7b112733ab246e258308	2923	Anonymous passage below girth
+2560	research/autonomous/experiments/2560-native-passage-exchange-parity/	de453994112fc379556de5a55a08a5c1341abe14	2924	Passage exchange parity
+2561	research/autonomous/experiments/2561-native-paid-live-exchange/	1ffdf08bb8b48d5ea640e41ec5e02a1191be8219	2926	Paid live exchange
+2562	research/autonomous/experiments/2562-native-continuing-gate-history/	fa7c09e074e41371a5759c5987a0a539c45ad9da	2927	Continuing gate history
+2563	research/autonomous/experiments/2563-native-formed-passing-capacity/	ac4c364a031c3c2a97955e52455765777886e5dc	2928	Passing capacity from actual service
+2564	research/autonomous/experiments/2564-native-formed-capacity-bootstrap/	0f19902509df250ffc897001796dfc3618193e2b	2929	Service-built capacity bootstraps
+2565	research/autonomous/experiments/2565-native-formed-capacity-contingent-use/	ebadf1370243d4ddff420304178b3c96f342cc63	2930	Earned capacity under contingent use and loss
+2566	research/autonomous/experiments/2566-native-third-formed-capacity/	0923f80511e4478982de62bd20c7997b4a1287ab	2931	Third earned capacity
+2567	research/autonomous/experiments/2567-native-retire-ancestral-scaffold/	6c1fbee28c7266646d034cea401455e264247e77	2932	Retiring ancestral scaffolds
+2568	research/autonomous/experiments/2568-native-paid-scaffold-retirement/	6db6074a136190357b2a953b4107cd7f8e042e7a	2933	Paid scaffold retirement
+2569	research/autonomous/experiments/2569-native-redeploy-earned-stock/	70a87bf04b1b6e9cf2fc13c686fd2256b1db2d82	2934	Redeploy earned stock
+2570	research/autonomous/experiments/2570-native-continuous-stock-custody/	f8e7f42798d8a5512d6e7cf60bd292f65a0bc8a1	2935	Continuous stock custody
+2571	research/autonomous/experiments/2571-native-earned-seam-coupling/	585884809fc01181b23452caed7971e3933e6051	2937	Earned seam coupling
+2572	research/autonomous/experiments/2572-native-dormant-seam-causal-windows/	974329b133b298e5d1eb43711539e3f82218ee77	2938	Dormant seam causal windows
+2573	research/autonomous/experiments/2573-native-earned-seam-stock-rebinding/	9e4539e9913f944824403cc71c3f1efce1619cf1	2939	Earned seam stock rebinding
+2574	research/autonomous/experiments/2574-native-expiry-before-commit/	c76811f8cebcc26352aaee79a2a10e5c2bf3894e	2940	Expiry before physical commitment
+2575	research/autonomous/experiments/2575-native-defer-physical-commit/	f0c2a9fd9deb59e819735e2e6720afdf080f234f	2941	Defer physical first commit
+2576	research/autonomous/experiments/2576-native-consumed-deferred-choice/	7f1ccd139f43e6584b70a19272112756f3ff55a6	2942	Consumed deferred choice
+2577	research/autonomous/experiments/2577-native-capacity-rearms-cut/	f632d933f28494f94647fe57c29bce46864ea6ce	2943	Capacity rearms the cut
+2578	research/autonomous/experiments/2578-native-multiportal-return-credit/	65b23907ec8c62fb7433600865f7da1817958a05	2944	Multiportal return credit
+2579	research/autonomous/experiments/2579-native-causal-occupancy-receipt/	f3b222a1b0f6a8c544ed9a11b3eccd6a7ac328e7	2945	Causal occupancy receipt
+2580	research/autonomous/experiments/2580-native-binding-occupancy-receipt/	51ad0cb33a491da4daae0e70d6a1d68c54407ada	2946	Binding occupancy receipt
+2581	research/autonomous/experiments/2581-native-earned-shared-capacity/	7aa663166a353429ff605720e7f11648f0796daf	2947	Fixed geometry and paid future seat choice
+2582	research/autonomous/experiments/2582-native-departure-powered-capacity/	604c4c4435011b3d29bc977f40308664ba51c92f	2948	Departure-powered capacity
+2583	research/autonomous/experiments/2583-native-supported-detent-reuse/	bd5658d48d624070606b0c1ff71bc964ad749640	2949	Continuing load as a physical safety part
+2584	research/autonomous/experiments/2584-native-earned-retaining-path/	f982daf61a52415c9cf73138e8f758a355a78863	2950	Useful arrivals seat a retaining path
+2585	research/autonomous/experiments/2585-native-composed-support-choice/	dca9a24be3cb7905f420b3048291b173efbf19d8	2951	Shared prerequisite prevents direct composition
+2586	research/autonomous/experiments/2586-native-rerouted-unspent-choice/	e1e80da5f201a96476e92e07feba6f662fc90454	2952	Alternate route preserves a late gate choice
+2587	research/autonomous/experiments/2587-native-return-route-contingency/	cfad076d648238add24f4e2ce7395e8b94aabe2a	2953	Physical return does not restore contingent choice
+2588	research/autonomous/experiments/2588-native-contingent-return-timing/	6948159d5e3bf3ffc1b119957402acc02f0b746b	2954	Physical prework buys later disclosure
+2589	research/autonomous/experiments/2589-native-hedge-residual-authority/	ed0fc6a764f2cacd5d269f6c17fc7459ae5a3734	2955	Spent control leaves usable geometry
+2590	research/autonomous/experiments/2590-native-physical-read-or-act/	1d14cc4b605099e9bfbe4cfdbdac37cfba5aca63	2956	Physical read or productive attempt
+2591	research/autonomous/experiments/2591-native-heldout-structural-handoff/	06a79e526edbd72c959709df305c2b0e330a3cec	2957	An earned bay survives a real two-job handoff
+2592	research/autonomous/experiments/2592-native-physical-circulation-certificate/	7905f1d34336b1052f5bc5c87dc1f9a5f80f027c	2958	Physical circulation limits what home positions can certify
+2593	research/autonomous/experiments/2593-native-cyclefree-role-frontier/	7c65f56ff59159d4cdd81283931f9420e21bf940	2959	Cut a real route without slowing scoped duties
+2594	research/autonomous/experiments/2594-native-composition-of-safe-closures/	9a38abc330ed73331be91915d80cf717bd4f1e15	2960	Both verified route removals compose here
+2595	research/autonomous/experiments/2595-native-minimum-role-topology/	779dc661677998c959575b6d6cc2fb3243147c05	2961	Minimum hardware for the scoped continuing roles
+2596	research/autonomous/experiments/2596-native-star-reachability-obstruction/	47a118a4f9eb8c977d2405ca32bb524933a5f994	2962	An empty hub cannot pay the required outward stroke
+2597	research/autonomous/experiments/2597-native-occupancy-orientation-information/	86ad36662ab60da8ab0a99c75ef09e9b844e0d25	2963	What physical counts can tell you
+2598	research/autonomous/experiments/2598-native-contingent-identity-service/	31386159b882d0ce9ad2032fb85359ac583ad639	2964	Physical service without naming the worker
+2599	research/autonomous/experiments/2599-native-ordered-bay-selection/	43e8eb37685cc15adddd9ba54fd9e2b0633eb0e7	2965	Physical arrival order can replace indexed selection
+2600	research/autonomous/experiments/2600-native-forced-work-arrival-order/	b284e7526eab3ca1dbfa5e402ca5236a32fc5e7a	2966	Physical arrival order can block a legitimate late release
+2601	research/autonomous/experiments/2601-native-dormant-mouth-reconnection/	9773057b9dabf78da09c3d8c4c2646d4a01b0f7e	2967	Dead-end detour can reorder real access
+2602	research/autonomous/experiments/2602-native-physical-refusal-as-cue/	1dbd81058803e444c42d7cd0b76f7acec544b9e5	2968	Physical refusal can replace an identity read
+2603	research/autonomous/experiments/2603-native-ambiguous-physical-refusal/	84816728618b6219ec2009aa137445cacbbec683	2969	Refusal stops naming the target before real release
+2604	research/autonomous/experiments/2604-native-work-ordinal-release/	0258602b15c8ecee34c05e96fb721d71dde929b5	2970	Physical progress is not just busy work
+2605	research/autonomous/experiments/2605-native-retire-route-on-return/	e12f1740a26472042f0092563f64dcc82e8715b3	2971	Retire an old route at a true return
+2606	research/autonomous/experiments/2606-native-cargo-as-admission/	458cd7d969225356e5557d4c82c990df93ea6651	2972	Useful physical delivery as its own admission
+2607	research/autonomous/experiments/2607-native-delivery-stage-alias/	d962d5e66d36a22d024ead2f50539f757ab00e4a	2973	A true material snapshot can hide which work phase is safe
+2608	research/autonomous/experiments/2608-native-stable-bay-slots/	f068b6b58b1ca0a5549712fd8946bcb8854c7413	2974	Stable bay slots and phase
+2609	research/autonomous/experiments/2609-native-phase-from-productive-exit/	c72b595247d227b551ca9c408097b00005810447	2975	Phase from productive exit
+2610	research/autonomous/experiments/2610-native-paid-physical-rearm/	352e783fe1dd3f7cd0c57f7abaa52e2b91c81f00	2976	Paid physical rearm
+2611	research/autonomous/experiments/2611-native-inherited-clamp/	fb9cd061b0c2fbfffcd25985cc2865dd6397b987	2977	Inherited physical clamp
+2612	research/autonomous/experiments/2612-native-composed-inherited-clamp/	d598b502478307994911cc3247fe476cc719c927	2978	Composing inherited physical support
+2613	research/autonomous/experiments/2613-native-tied-force-support/	171236e58253d13b1f56b9686f78032c4d01e1ce	2979	Tied force support
+2614	research/autonomous/experiments/2614-native-earned-writable-loop/	c39916d6083efdee81758c95d1e5e212529ee56e	2980	Earned writable transport loop
+2615	research/autonomous/experiments/2615-native-writable-loop-custody/	a7f33c8bcfac63ae7bbd3bd8aaafce03be9c72b5	2981	Writable route and actual custody
+2616	research/autonomous/experiments/2616-native-acquired-local-relay/	590d905e492807d03fc681f7a80af752d8f3b0e1	2982	Acquired local pulse relay
+2617	research/autonomous/experiments/2617-native-real-recipient-hold/	39073d2a8ad226c40cb67e86c6b057e8d56f2067	2983	Real recipient hold
+2618	research/autonomous/experiments/2618-native-relay-composition/	bca7fe6ba2f500f9b85f0480669a10e51dfb4062	2984	Composed physical relays
+2619	research/autonomous/experiments/2619-native-held-output-epoch/	995adc084352987043c12a383a59c466d2d13638	2985	Held output and fresh epoch
+2620	research/autonomous/experiments/2620-native-guarded-reserve-dispatch/	1252a273390b3627613230a109583efe238d8153	2986	Guarded reserve dispatch
+2621	research/autonomous/experiments/2621-native-role-neutral-reserve/	b5a8466cc3fbf61974b28b91201abbc9bb7ce1f5	2987	Role-neutral physical reserve
+2622	research/autonomous/experiments/2622-native-service-retained-sign/	796139c86103e71002f62c311d506c36f0e74e9c	2988	Service-retained sign
+2623	research/autonomous/experiments/2623-native-bound-vs-pooled-reserve/	fa56d526a836c9ba405150693ac84390b20baab6	2989	Bound versus pooled reserve
+2624	research/autonomous/experiments/2624-native-maintenance-carried-evidence/	89a57b76e6cb1af25a077acff562f835900bc53e	2990	Maintenance-carried evidence
+2625	research/autonomous/experiments/2625-native-acquired-transition-cascade/	1c8536d10e2aa283f9cb27807a719b4e70c85754	2991	Acquired transition cascade
+2626	research/autonomous/experiments/2626-native-contingent-acquired-transition/	b5246eebb9361f29183f52957912bb19fd7fe97a	2992	Contingent acquired transition
+2627	research/autonomous/experiments/2627-native-composed-contingent-stages/	b4e1c41ddbd34cab04cb23f514f68e121f293e28	2993	Composed contingent physical stages
+2628	research/autonomous/experiments/2628-native-earned-shared-stage/	8dcd1ec159ceebedafe2fd934faec79901a41bf0	2994	Earned shared stage
+2629	research/autonomous/experiments/2629-native-dormant-coupling-compatibility/	2c71d9ea4a4009fab95faf9c86a1412b2e452de4	2995	Dormant coupling compatibility
+2630	research/autonomous/experiments/2630-native-use-only-physical-index/	3d1869f271e80aedd1bfe4533593461fc6a7df86	2996	Use-only physical indexing
+2631	research/autonomous/experiments/2631-native-retired-material-reclaim/	2264ba9d16e42d3a928cff2268af5f795f3b1630	2997	Retired material reclamation
+2632	research/autonomous/experiments/2632-native-causal-drain-reclaim/	adc7ae81a0444414681a32be8a519230c3c62881	2998	Causal drain reclamation
+2633	research/autonomous/experiments/2633-native-co-product-drain/	02e91079ffe0636187b297e6baa0c55adff87533	2999	Co-product drain witness
+2634	research/autonomous/experiments/2634-native-projective-reclaim/	1cb1992951bc571b240ac78ee7b879b43e19e01b	3000	Projective reclamation
+2635	research/autonomous/experiments/2635-native-dynamic-reclaim-quotient/	f14d110343504f747bc5a1589b01527527a68a35	3001	Dynamic reclaim quotient
+2636	research/autonomous/experiments/2636-native-current-side-update/	d91c18250d9fe67059b44e740b95f83db0dc5c64	3002	Current side update
+2637	research/autonomous/experiments/2637-native-independent-side-basis/	5cb977e743865838a25a86a76706d8fe6ca821cb	3003	Independent side basis
+2638	research/autonomous/experiments/2638-native-erased-side-origin/	bdb57f2d9d1cdcbda082de36d719f91bd20f1c6d	3004	Erased side origin
+2639	research/autonomous/experiments/2639-native-nonrepeatable-side-evidence/	ec87830ddc9f6926f81ee0ae808fd99185f99edd	3005	Nonrepeatable side evidence
+2640	research/autonomous/experiments/2640-native-actuation-after-evidence/	d6dfc484dff6f052b801e92241fad9a7fdad0480	3006	Actuation after evidence
+2641	research/autonomous/experiments/2641-executable-retained-key/	363b99f2e6b277be8862f6923ded89d66060850e	3007	Executable retained key
+2642	research/autonomous/experiments/2642-outlet-residual/	bd40ea7f80aeabf089974eabb2bda36cdb288524	3008	Real outlet residual after rekey
+2643	research/autonomous/experiments/2643-drive-through-rekey/	87f61bd6bef63b54fb25e84093947f18450b51a1	3009	Drive-through rekey
+2644	research/autonomous/experiments/2644-service-exit-handoff/	e44a58c10bbab855796e8b50e8e8fb93da1a96fe	3010	Productive exit handoff
+2645	research/autonomous/experiments/2645-common-load-standby/	8847903c13fa0db96d58328751e333bd5de0f577	3011	Common load standby
+2646	research/autonomous/experiments/2646-live-stroke/	af86ea7e2bf539d44bd55436db3286059035d33a	3012	Live elastic stroke
+2647	research/autonomous/experiments/2647-live-preload/	6ea82ec55d9c40d8dff6ad4fb900723022b0413c	3013	Live preload
+2648	research/autonomous/experiments/2648-inherited-braces/	03370b9de35712a42092113b7b249c50c62a321a	3014	Inherited productive bracing
+2649	research/autonomous/experiments/2649-paid-work-window/	59fdba4c734f5acd43f924b26f2f55ae11833827	3015	Paid real repair window
+2650	research/autonomous/experiments/2650-strengthened-history/	6e6aa4e109392bb7dd02143fe9b701e7224de7c0	3016	Strengthened service history
+2651	research/autonomous/experiments/2651-composed-contact/	f1894d2a2596a0f27e9fa0e9875a5ab481e124c0	3017	Composed contact
+2652	research/autonomous/experiments/2652-paid-closure/	0931468c1c2c124b08580148494644f0c90af535	3018	Paid loop closure
+2653	research/autonomous/experiments/2653-service-renewal/	d11727cce8f18193cc37e5e158476f0c513d3088	3019	Live service renewal
+2654	research/autonomous/experiments/2654-service-acceptance/	44d33fa20bb49d1f06379588ed5d2d78ad449fdd	3020	Hidden service acceptance
+2655	research/autonomous/experiments/2655-service-dock/	e51d2e0404e0b6d2c8843d3d8852982ca980d830	3021	Service dock common motion
+2656	research/autonomous/experiments/2656-paid-prefix/	1d05041132b8b9fe74e331aed311a33a0be0bf92	3022	Paid shared prefix
+2657	research/autonomous/experiments/2657-paid-rebind/	a64c6406fc13943dbc06a1719d0e20d5122ff7f5	3023	Paid rebind
+2658	research/autonomous/experiments/2658-paid-recharge/	0810c043ee4261ccd65d528ba309bdf6150b3b3a	3024	Paid lifted stock recharge
+2659	research/autonomous/experiments/2659-typed-lifts/	d32f5d213918e508da95695fab193ae9e58ff93d	3025	Typed lift stock
+2660	research/autonomous/experiments/2660-paid-second-entrance/	d2b4ce9218cb5a3261dac36ea73685fb5b73c0eb	3026	Paid second entrance
+2661	research/autonomous/experiments/2661-reciprocal-contact/	9ee5a9211703f1b92efc47367bb144183768cf69	3027	Reciprocal served contact
+2662	research/autonomous/experiments/2662-mating-restore/	0eead4eb01310904240225ac4fed44e940af16ac	3028	Mating restore
+2663	research/autonomous/experiments/2663-real-contact-seating/	22d3f829c4a24cd6e03046c963c68a6d1aa8afe9	3029	Real contact seating
+2664	research/autonomous/experiments/2664-real-return/	faecda10cdb4f061d1310e301f35ea6025cd3511	3030	Real departure return
+2665	research/autonomous/experiments/2665-real-compliance/	fdfb410ffbbd704439b0d412791da80ce47763ab	3031	Real compliant return
+2666	research/autonomous/experiments/2666-real-product-brace/	7906ca8de10cb07539e07b98de4c93bc7e5a0a18	3032	Real product as brace
+2667	research/autonomous/experiments/2667-real-offcut/	88f3801b9b0ac3f5de37733d2ef88a02f1f54c05	3033	Real separable offcut
+2668	research/autonomous/experiments/2668-real-rejoin/	338329f5582ddec115c57b12f4b6ac8559791d6f	3034	Real returned part
+2669	research/autonomous/experiments/2669-real-substitute/	1b27bbbe91058643372d100eb3a1502d88aefcb2	3035	Real substitute
+2670	research/autonomous/experiments/2670-real-strength-witness/	46bf3f27b050fdeb2489628572f2aa089635df34	3036	Real capability witness
+2671	research/autonomous/experiments/2671-real-identifying-load/	c4252ae86e3a1eb2a1b7b7b5702d632afe1e9b0d	3037	Real identifying load
+2672	research/autonomous/experiments/2672-real-task-sufficient-load/	2f8d6ca55f3450ee131f793dcbd1bd311e0b82f9	3038	Task-sufficient real load
+2673	research/autonomous/experiments/2673-real-drift-cancellation/	dc850503ad865e3967c8afca8345eae7f327eed7	3039	Real common-part drift
+2674	research/autonomous/experiments/2674-real-contingent-correction/	6b120ce8bd146a9482a5bccd79869b9441a081c0	3040	Real contingent correction
+2675	research/autonomous/experiments/2675-real-reversal-stock/	e842cd8df69f2a0aab297c54a5f5837e4353fbee	3041	Real reverse stock
+2676	research/autonomous/experiments/2676-inherited-return/	107bb19b782022ae4f307d1f285a9be3823f0ec0	3042	Inherited actual return
+2677	research/autonomous/experiments/2677-inherited-joint-return/	408254981a9f229f02f4de6376fd00b8716a293d	3043	Inherited joint return
+2678	research/autonomous/experiments/2678-real-output-holder/	80152167a3d77dc5eace031cb6424d04c7eebba8	3044	Actual output holder
+2679	research/autonomous/experiments/2679-real-detachable-holder/	70302e1a41b735d74f36673d60301aa245c5c2ba	3045	Real detachable holder
+2680	research/autonomous/experiments/2680-real-service-buffer/	1a6998d7459c2bccae21128cbf80d61fd8fcc950	3046	Real service buffer
+2681	research/autonomous/experiments/2681-real-route-functions/	168aed928e9c799bf7608c637021fae76b00a8df	3047	Real route function
+2682	research/autonomous/experiments/2682-real-shared-feed/	ffe0681f7594e45a5a0a3a059a45d673d8fb9a8a	3048	Shared real feed
+2683	research/autonomous/experiments/2683-real-live-projection/	5c65525bdfc3c9292236c5b78f416270f9d24c00	3101	Actual current old projection
+2684	research/autonomous/experiments/2684-real-live-invariance/	b019371d55772ec0213d47abdc074febfa7ed240	3102	Real live invariance
+2685	research/autonomous/experiments/2685-real-obligation-span/	5400bd6151b1768dc501831235bae6654d5f6796	3103	Real old obligation span
+2686	research/autonomous/experiments/2686-real-live-retrieval/	c346915a2a22cf18d1348737e3fa1e57f640a94f	3104	Real live retrieval
+2687	research/autonomous/experiments/2687-real-future-retrieval/	853ad1362efc9ffe9934db9532a603dabec3985f	3105	Real future retrieval
+2688	research/autonomous/experiments/2688-real-reference-transport/	382e735b2a7644455e13fe365a290c890c96cb66	3106	Real reference transport
+2689	research/autonomous/experiments/2689-real-kernel-handoff/	cdd4c9d13604e94a944544d36b58041bf2658d48	3107	Real kernel handoff
+2690	research/autonomous/experiments/2690-real-kernel-rescope/	8eee8e033d20be0c8bfaacb7668815c14ff79604	3108	Real kernel rescope
+2691	research/autonomous/experiments/2691-earned-joint-occupancy/	00f5aa196d3091d4b4cd56aeac1a2a44adca37ca	3109	Earned joint occupancy
+2692	research/autonomous/experiments/2692-inspection-handoff/	cf3e8439db25888ee33458f3d851d1c0f9a46930	3110	Inspection handoff
+2693	research/autonomous/experiments/2693-moving-inline-support/	7ad774784bcc0fecaf042bfa624d4b27a5bdcf9a	3111	Moving inline support
+2694	research/autonomous/experiments/2694-online-vacancy/	2e3a8994ca3cec8e6b0245aff37684526804cefa	3112	Online vacancy authority
+2695	research/autonomous/experiments/2695-paid-slack-grant/	729a8f92159112869a66221133ad62c63d104582	3113	Paid slack grant
+2696	research/autonomous/experiments/2696-composed-clearance/	9719684aab938b7fe1fc8c3aa8d4130f51e7c338	3114	Composed clearance
+2697	research/autonomous/experiments/2697-phase-contact-geometry/	3f971a57ff09a48242ab1b976c35a13eba7121d5	3115	Phase contact geometry
+2698	research/autonomous/experiments/2698-earned-side-coupler/	de87ddeda7e209afd0dc5a81977844679c2f4a8a	3116	Earned side coupler
+2699	research/autonomous/experiments/2699-co-carried-phase-coupler/	85da1e3ea348cdbab2aeac1a817015d85538ab70	3117	Co-carried phase coupler
+2700	research/autonomous/experiments/2700-co-moving-live-interface/	84d89e8b60a9887962fd071d44d9cfa2ae63b25b	3118	Co-moving live interface
+2701	research/autonomous/experiments/2701-writable-phase-transducer/	27a042c2cee9c1deb606fb70bac03941ab77ebd3	3119	Writable phase transducer
+2702	research/autonomous/experiments/2702-physical-rebind-envelope/	d9c361d06eace612824ae6627c7fc2aac80d91d1	3120	Physical rebind envelope
+2703	research/autonomous/experiments/2703-consumed-change-permit/	b875191bea07dbce14ea40eca58eefcfd6906c6e	3121	Consumed change permit
+2704	research/autonomous/experiments/2704-stroke-versus-change-scope/	ae4e0bc7b9356c0a42169311cdf745b94c2e4a00	3122	Stroke versus change scope
+2705	research/autonomous/experiments/2705-physical-co-motion-compensation/	07cd82588e1a750d2a6ce191aed5665f89e344db	3123	Physical co-motion compensation
+2706	research/autonomous/experiments/2706-marker-parity-and-live-role/	ca4b25dd5d1ef7fb141ae02f4c25ff82e6120149	3124	Marker parity and live role
+2707	research/autonomous/experiments/2707-parity-scale-and-access/	236263636a0aa276d8ecacd338d3742c6073ff2d	3125	Parity scale and access
+2708	research/autonomous/experiments/2708-productive-exchange-custody/	a3cc2407f22921ae67179c4f1eb1042a7c19e01c	3126	Productive exchange custody
+2709	research/autonomous/experiments/2709-contact-selected-custody/	e52283a0091d5980b360af26d7bf16a7ab3e946b	3127	Contact-selected custody
+2710	research/autonomous/experiments/2710-managed-port-release/	8cd79d800210ce9acbd80e9fe1dab5d0da560d4c	3128	Managed port release
+2711	research/autonomous/experiments/2711-productive-wear-logic/	01cef70e8dbb0e3ccadd7a74eb8e57897af4d756	3129	Productive wear and logic
+2712	research/autonomous/experiments/2712-earned-collision-xor/	29decc15f6871324010bb4b7ea2280cca18a8ccf	3130	Earned collision XOR
+2713	research/autonomous/experiments/2713-productive-causal-closure/	a5dd26b8081efb8e76e6eeb5d92832f6061c37ce	3131	Productive causal closure
+2714	research/autonomous/experiments/2714-collision-reuse-material/	2c306a4c31edec40a7d1d640c467b83231f00f61	3132	Collision reuse material
+2715	research/autonomous/experiments/2715-persistent-collision-workload/	471e6814b6b3d17002f1959672529d111a56dd8b	3133	Persistent collision workload
+2716	research/autonomous/experiments/2716-typed-return-memory/	b8f517b0b478fdcc08a51b639b61b348b53f4f06	3134	Typed return memory
+2717	research/autonomous/experiments/2717-aggregate-versus-origin/	91597dfeb9f1c6c39e1feedfa3cef10b07c515cd	3135	Aggregate versus origin
+2718	research/autonomous/experiments/2718-contingent-escrow-actual-stock/	e1537760c21c9bff5233947e196147e586290553	3136	Contingent escrow with actual stock
+2719	research/autonomous/experiments/2719-common-early-preposition/	873b2cb9b729e11212466f43227646122f644724	3137	Common early preposition
+2720	research/autonomous/experiments/2720-shared-standby-boundary/	322bc8fe1b62da984541a4563196dddce31f2a84	3138	Shared standby boundary
+2721	research/autonomous/experiments/2721-composed-local-collision/	4d681142b63a1ba75b575f7d2acf5fb18c9889ea	3139	Composed local collision
+2722	research/autonomous/experiments/2722-live-signal-local-power/	174153e3dd08904b06e7d80090cac558060c7c3d	3140	Live signal and receiver power
+2723	research/autonomous/experiments/2723-spent-carrier-placement/	85bae3d57595befdc433812ce65901821418e1c5	3141	Charged carriers retained at work sites
+2724	research/autonomous/experiments/2724-load-products-residual-routing/	a005ef3973b3874e7faec140b74a7be8dc73456c	3142	Load-bearing products compose through spare routes
+2725	research/autonomous/experiments/2725-live-load-detent-overlap/	ccc91eeeba1686ddcf6c8a25a9d172a91d931804	3143	Live load detents and shared support capacity
+2726	research/autonomous/experiments/2726-binding-duty-handoff-windows/	8f939b9fdaad635706983f51d0903c339a47c9a0	3144	Binding old duty handoff windows
+2727	research/autonomous/experiments/2727-early-clue-competes-with-action/	dd1efe4d0069ddc155ee267766a2119297823c2e	3145	Early evidence competes with the action it informs
+2728	research/autonomous/experiments/2728-one-use-reserve-is-local/	349d853236d00bc171375b237e1c199fcfc56123	3146	A one-use reserve is physically local
+2729	research/autonomous/experiments/2729-real-regenerative-handoff/	70422ccff00972024a19abd7ce74a521d16ee3d6	3147	Real regenerative handoff
+2730	research/autonomous/experiments/2730-retained-work-cavity/	cc84063b95091a9e9153c5f087a8bbc057f16622	3148	Retained work in a real cavity
+2731	research/autonomous/experiments/2731-earned-transform-repertoire/	555b22807a800d570d0c7a9d15c64ea6a74e6acb	3149	Earned transformation repertoire
+2732	research/autonomous/experiments/2732-earned-output-vacancy/	9efc715e63e7d1d1634243dea1865eaf074cc446	3150	Earned output vacancy and destructive logic
+2733	research/autonomous/experiments/2733-restored-mass-lost-origin/	2fdaebaa855785cfafa7c7dfa5e8f386aa398c54	3151	Returned mass can hide lost origin
+2734	research/autonomous/experiments/2734-fresh-departure-role-receipt/	98ced5181f8bd3d9f1a36df02839f5f4e1ddec2f	3152	Fresh departure role receipt
+2735	research/autonomous/experiments/2735-ordinary-work-rearms-mark/	141f04d8ff14aa65f71b5b76e9b3444a840bb6ed	3153	Ordinary old work rearms a physical marker
+2736	research/autonomous/experiments/2736-receipt-after-operation-extension/	f6c6fa9e61445d8347c4e02bcbfcf971653f04e7	3154	Receipt sufficiency after operation extension
+2737	research/autonomous/experiments/2737-stock-geometry-replaces-receipt/	cd8882b9c671b3f407ef14c08982e94f3db54fef	3155	Physical stock geometry replaces late receipts
+2738	research/autonomous/experiments/2738-nondestructive-physical-count/	f0ac5eed8705ac458725a4f129c9c9fbce7e1dea	3156	Nondestructive shared physical count
+2739	research/autonomous/experiments/2739-ordinary-contrast-with-live-count/	c23e592f5f8c59ac14421654b2b210656a547a97	3157	Ordinary contrast under live count
+2740	research/autonomous/experiments/2740-current-count-with-real-gates/	81d9c4f262b58fc25244f7da2be4cf851b6f3e83	3158	Continuous count from real gate work
+2741	research/autonomous/experiments/2741-independent-boxoban-live-goal/	cede9de5a3f11131176ffef8a2dc253c11d5103b	3159	Independent Boxoban live-goal composition
+2742	research/autonomous/experiments/2742-boxoban-reversibility-proxy/	dcb95749587ee5efdb2a7124fe9d091ce0e8834a	3160	Boxoban reversibility is a weak proxy
+2743	research/autonomous/experiments/2743-boxoban-old-footprint-mapping/	79a9ab1ce35bebd3ebcbbd104abef4bb5850469a	3161	Ordinary map from useful first work
+2744	research/autonomous/experiments/2744-boxoban-coded-footprint/	d04baf3346276a3ac8c26f5ff4d94f74dbaf6730	3162	Boxoban coded footprint and retrieval
+2745	research/autonomous/experiments/2745-boxoban-equal-history-null/	88db063693c5c013667f9a7916845f7d6e0397ad	3163	Equal-work observation choice null
+2746	research/autonomous/experiments/2746-boxoban-doubly-locked-order/	4ca4aa3b9ceca1b1fdf610c3b0569087a0061d13	3164	Boxoban double old duty ordering null
+2747	research/autonomous/experiments/2747-baba-editable-rule-reach/	eb48ffa0fe43e6ad00fe6fe1c7ff2ef56d742d2f	3165	External editable-rule reach
+2748	research/autonomous/experiments/2748-baba-scoped-rule-interference/	68229d29683a53f8c6919604aba40af433c3b039	3166	Scoped rules can silently lose old protection
+2749	research/autonomous/experiments/2749-baba-shared-word-atomic-switch/	dbc51c660b01f1054eed5630b058ff3a6b5bb035	3167	One shared word yields a real atomic switch
+2750	research/autonomous/experiments/2750-baba-work-formed-rule-junction/	163c369d5354c42d2ce155dae3f5191b169c3e3d	3168	Work-formed rule junction
+2751	research/autonomous/experiments/2751-baba-four-token-scope-menu/	c7ac0c8e72cd667a7eb7a59c575a112d69b2581c	3169	Four-token physical scope menu
+2752	research/autonomous/experiments/2752-baba-chain-net-edits/	589b1838e2aaf028f16d15c621d55b844623f51a	3170	Physical chain motion is not independent rule activation
+2753	research/autonomous/experiments/2753-async-scoped-update/	31a7723b20841d6099cfbb131759a10bb50917fa	3171	Asynchronous scoped continuity
+2754	research/autonomous/experiments/2754-safe-refusal-before-unknown-scope/	465abe4d6fed919b26187e141a1186105103e160	3172	Safe refusal before an unknown scope
+2755	research/autonomous/experiments/2755-refusal-cause-and-real-retry/	f3091fc84ec165a2a80f864567015edcc5082cf7	3173	Refusal cause and real retry
+2756	research/autonomous/experiments/2756-old-load-exposes-cause/	4019f675464779c8c2c0a8cab9d3a2c638e22732	3174	Old load exposes the cause only when coupled
+2757	research/autonomous/experiments/2757-baba-broader-static-scope-menu/	789881a35e485e3173aa4174a00bac106d7cd5c8	3175	Broader static physical scope menu
+2758	research/autonomous/experiments/2758-baba-reconfigure-not-static-stock/	3494e32951347b1a3621a913dcf920cb78367073	3176	Paid reconfiguration trades stock for time
+2759	research/autonomous/experiments/2759-baba-typed-standby-scope/	a3b172e8ed9bea7c46b112b36337a458b33d7974	3177	Typed reserve protects only a matching later role
+2760	research/autonomous/experiments/2760-baba-rearm-and-next-role/	a4a116b02833012270ce246c3a09b819a950ded0	3178	Rearmed words do not guarantee timely next-role action
+2761	research/autonomous/experiments/2761-hpp-productive-flow-turning/	1a30dadd5d7973c2c59721b1ace7cddca0eb85a4	3179	Old HPP traffic enables a few genuine later turns
+2762	research/autonomous/experiments/2762-hpp-second-turn-and-old-return/	de7e015a22f1add032502e6ede3064d959ac2946	3180	Second turn did not preserve old return
+2763	research/autonomous/experiments/2763-hpp-return-one-circuit-late/	c9e204001368d882ee745f741ca54fb24fcbfd6a	3181	Old service is one circuit late, not erased
+2764	research/autonomous/experiments/2764-hpp-early-return-still-misses/	c862be56439908ed31f21171f96b935adb12f832	3182	Early return still misses live old work
+2765	research/autonomous/experiments/2765-hpp-one-tick-visit-not-standby/	6e5edc81ab3206c4fe0b050e909dd9a3ffa31e39	3183	A completed visit is not continuous standby
+2766	research/autonomous/experiments/2766-dijkstra-live-splice-predecessor/	6ccec1f729a7e8d1922439aa85f336eea36b23e1	3184	Live splice needs fresh predecessor state
+2767	research/autonomous/experiments/2767-dijkstra-exclusive-value-gated-splice/	d1b41b68036b20ae60fea43ebaa16100a024a7f3	3185	An old same value safely admits a live splice
+2768	research/autonomous/experiments/2768-dijkstra-handoff-delays-new-service/	33bc6eb209b538e3a9ec4bae0e5448ba5cefa789	3186	Comparison-free handoff shifts who waits
+2769	research/autonomous/experiments/2769-dijkstra-alias-lacks-second-member/	1125f51e08896b1a06ed8d96fff58f95f87c43f9	3187	A safe alias does not create a second member
+2770	research/autonomous/experiments/2770-dijkstra-relative-receiver-bit/	d1f5207f6f5bc55cc4957b29ea9cc9f16f7fe0e3	3188	A relative bit restores real service conditionally
+2771	research/autonomous/experiments/2771-dijkstra-gray-eliminates-grouped-write/	75910b555c52d5310cfc1cd2a41856e17c948506	3189	Gray encoding removes grouped writes only for original moves
+2772	research/autonomous/experiments/2772-dijkstra-induced-gray-rejects-shortcuts/	cdb1ccc4b5292426bc4e40e9468e15da638bd969	3190	One more bit rejects shortcuts, not false neighbors
+2773	research/autonomous/experiments/2773-dijkstra-real-work-causal-evidence/	5af02c00eb3d18cee6177668828d766a88bc817b	3191	Actual work can certify its own effect
+2774	research/autonomous/experiments/2774-material-selects-stroke-not-duplicate/	5103397de726b1317ba5abcd9412c956cb5e85d1	3192	The working object can select the stroke
+2775	research/autonomous/experiments/2775-cancellation-before-production/	b45587cb6cef8affaaa64bd7987cd5e8aad9a5bd	3193	Cancellation prevents production only before commitment
+2776	research/autonomous/experiments/2776-exclusive-rights-replace-cancellation/	5eaa6afefa386d8a5950ae1eba86a70cb0bf7ea2	3194	Exclusive production rights do not guarantee readiness
+2777	research/autonomous/experiments/2777-real-unused-permit-return/	6fc244913e7c2a26f176a8a4bca94e3d089f82e5	3195	An unused permit must return or be proved
+2778	research/autonomous/experiments/2778-safe-silence-after-real-bound/	0ca8f18d4e05514a6a6cdb7bb19c5a2ca5d2c1b8	3196	Safe silence has an exact deadline
+2779	research/autonomous/experiments/2779-fifo-old-report-is-barrier/	b27dddad9e69c8233b62950edf7a25bc626efe6b	3197	The old FIFO report can close the arrival envelope
+2780	research/autonomous/experiments/2780-actual-unused-bit-needs-current-identity/	d061ed48d588096f7937c4da4513e35b75925051	3198	A real unused bit still needs current identity
+2781	research/autonomous/experiments/2781-retire-executable-copies-not-history/	ea683f211884043ecd648524b19d2aba114674bb	3199	Retire executable copies, not history
+2782	research/autonomous/experiments/2782-inert-receipts-still-have-future-value/	ac490f151026a423806631aad88d870d3268cb11	3200	Inert receipts retain evidence without retaining authority
+2783	research/autonomous/experiments/2783-archived-answer-not-actual-reach/	8cd6ffd3e93457671ddae73fb4249457a730a462	3201	Retrieval is not authority to execute
+2784	research/autonomous/experiments/2784-old-pose-overwritten-by-real-action/	5613beedd950a11f799f01819768d4060f63e425	3202	A physical pose can act and still erase a future option
+2785	research/autonomous/experiments/2785-real-move-retains-overwritten-pose/	4d2e0d09558ed25fdf146ace036104775dd82623	3203	A real move can record the pose it overwrites
+2786	research/autonomous/experiments/2786-ternary-pose-needs-complement-not-guesses/	fc6c21f0d861b320eb20cc36dacabf9d5e825224	3204	A complementary direction can remove the writer
+2787	research/autonomous/experiments/2787-true-closure-is-not-a-prediction/	4c3a5379add774f90ddbb8575c484cc683645112	3205	A real closed port is a constraint, not a prediction
+2788	research/autonomous/experiments/2788-supplied-target-is-not-emergent-action/	e68ead2beb7ec5a5c12593911c71c0cde6744cde	3206	A supplied target is not an executable first step
+2789	research/autonomous/experiments/2789-joint-coding-can-need-two-trits/	b65c1f2fed44a927218324d123521ff8752ef373	3207	Two separate one-trit phases can need two trits jointly
+2790	research/autonomous/experiments/2790-motion-pays-real-receipt-write/	b6436224002c0f8c7009fac042980aa2a41eef2b	3208	A genuine move can pay for a real receipt write
+2791	research/autonomous/experiments/2791-actual-completion-as-live-join/	e0815468a627125d534c3f6ba53b54ea5c100d59	3209	Real completion can admit a new branch at a real cost
+2792	research/autonomous/experiments/2792-acknowledgement-retires-authority-not-data/	06e9a6373c2a832c8443bc20d24db9ef02264b2a	3210	An old acknowledgement retires authority, not data
+2793	research/autonomous/experiments/2793-last-feasible-latch-hold/	0bd3e59133ef5957eecc213c4ef673a5a9e018d2	3211	Waiting to hold can preserve more old work
+2794	research/autonomous/experiments/2794-equal-holds-are-special/	82044651954430f7a34b73b26ed6089c31d6b625	3212	Equal-duration holds are a special case
+2795	research/autonomous/experiments/2795-real-rollback-replaces-forecast/	e1cf61cc4171b7d00026ffd303708944d5d32119	3213	A real way back can replace prediction
+2796	research/autonomous/experiments/2796-promised-output-resumable-progress/	fd801cd816d1071e103410a831b73957c3dca5a1	3214	A promised output need not be held continuously
+2797	research/autonomous/experiments/2797-nonblocking-is-not-sure-correction/	bc003a02c73dcba4dcfd9a9e05e040e655a0161f	3215	Nonblocking does not guarantee affordable correction
+2798	research/autonomous/experiments/2798-old-work-reveals-and-spends/	408cc9d19aae360b95986c7813ba97c937c6e7b1	3216	An old job can reveal the answer and consume the ability to act
+2799	research/autonomous/experiments/2799-old-actuator-spend-narrows-future/	17ca6469d261637c5c2b6a00b154d80f0b208b11	3217	Old work can consume a not-yet-known option
+2800	research/autonomous/experiments/2800-real-actuator-return-not-forecast/	78e49ac683b0c91fc1c8859fca70307bdca0220d	3218	Returning a real actuator can replace a forecast
+2801	research/autonomous/experiments/2801-old-assembly-creates-and-consumes-interface/	713ff8f46392d6a66951d7560ead3ab6c616f992	3219	Old assembly creates and consumes live interfaces
+2802	research/autonomous/experiments/2802-early-scaffold-spends-later-vacancy/	fe228fae7f1628316526431cb681495b5a4a5d88	3220	A useful scaffold can consume a later fresh attachment
+2803	research/autonomous/experiments/2803-portable-late-slack-replaces-lookahead/	33b2a153426b054550ce1ba054f7f6ddc40c1307	3221	Transferable time can replace early guessing
+2804	research/autonomous/experiments/2804-incumbent-slot-can-build-scaffold/	d1a3f6aeedd89e6fcbc6522e3e564301ffea1a5c	3222	The old slot can build a scaffold and still cost a slot
+2805	research/autonomous/experiments/2805-deferring-genuine-incumbent-pad/	f0c7a2ceb287ed3e2da2aaa86e13209b057c9a82	3223	Fungible old work permits a useful late choice
+2806	research/autonomous/experiments/2806-actual-old-receiver-defeats-false-equivalence/	1db7c6ace0b55a5f37f19bb430e5ed61940e5f27	3224	Legal tile placements are not equivalent old work
+2807	research/autonomous/experiments/2807-structural-ready-not-released/	98281eda31c726c8027afd115fe0353d58ec5721	3225	Structural readiness is not release
+2808	research/autonomous/experiments/2808-real-trigger-needs-propagation/	77caea263b53bd5e7b6ebbf2200d7b3ae35e5933	3226	Existing geometry routes a trigger, not instantly
+2809	research/autonomous/experiments/2809-pulse-meets-later-feed/	0a1348c6064874e033a0022139df1c89bcb8dd08	3227	A moving pulse and a later feed can compose
+2810	research/autonomous/experiments/2810-active-old-packet-cannot-reach-new-port/	f8218ad6b911ddc3bd6656f95af88e2347ff1e92	3228	A working old path can be irrelevant to a new trigger
+2811	research/autonomous/experiments/2811-more-runway-co-carriage-not-necessary/	852b575e3f02dbe6e7f934a690517dffc267a468	3229	More runway makes real co-carriage possible, not necessary
+2812	research/autonomous/experiments/2812-same-outputs-fewer-dedicated-transmissions/	ef52af5b51b05cdb594c0db4809e34049fec5b95	3230	Equal outcomes can hide a small work reduction
+2813	research/autonomous/experiments/2813-amoebot-staged-overlap-continuity/	d86b3faa3f0c6a967edc9d768500293f83e0e106	3231	Temporary overlap can preserve continuity without new reach
+2814	research/autonomous/experiments/2814-two-old-paths-still-allow-overlap/	dab579b689592d89663866590d5e6a34f04c9114	3232	Two old paths still allow overlap
+2815	research/autonomous/experiments/2815-adjacent-sockets-vacant-standby-cut/	706483c345d3b08d2aadee940ff58191a0333cca	3233	Adjacent sockets can cut old vacant service
+2816	research/autonomous/experiments/2816-concurrent-packets-during-reconfiguration/	dbb9d42a83c88c3699caa065fdde2d17331f071b	3234	Continuous standby is stronger than actual packet service
+2817	research/autonomous/experiments/2817-paid-vacancy-vs-atomic-motion/	f229a3ca85b3d036461e3e285cba940ef75ebce9	3235	Paid vacancy versus atomic motion
+2818	research/autonomous/experiments/2818-productive-transit-persistent-vacancy/	55eeddd8bdc0441919edb2fc1b97b87c6981fdef	3236	Productive transit and persistent vacancy
+2819	research/autonomous/experiments/2819-inherited-live-traffic-cradle-contention/	664054e89490337220d4b240965c12761cfdf5db	3237	Inherited vacancy under live traffic
+2820	research/autonomous/experiments/2820-departure-coupled-closure/	61b35469b87e1de785d51791ab7f8c9b9c9b3666	3238	A departure-coupled closure pays time, not stock
+2821	research/autonomous/experiments/2821-collision-interface-heldout-cost/	063af2f4fffed0a0b3413e3b8f98981bf8ff78d2	3239	Thin collision interfaces hide live costs
+2822	research/autonomous/experiments/2822-rule54-timing-gate-under-old-traffic/	27f83239e341ef7446ce7a453d68f353ddf0892d	3240	Old Rule 54 transport interferes with timing logic
+2823	research/autonomous/experiments/2823-common-mode-erases-rule54-signal/	c4b6e56eded7f7575cbad0805d707cb548b0cdc5	3241	A same-path reference erases the timing signal
+2824	research/autonomous/experiments/2824-single-shutter-live-formation/	20e8933aca7e3cecd12df6a22014ac0717b84a68	3242	One translating shutter shares live service
+2825	research/autonomous/experiments/2825-mandatory-coupling-same-pose/	f894f853d6713b545ae004eaf96b650bb11f7459	3243	Online choice versus inherited training pose
+2826	research/autonomous/experiments/2826-training-trajectory-repeat-and-reverse/	327851e4350ea45bb88bc94537ba7870be5c8c76	3244	Training trajectory shifts repeated and reversed readiness
+2827	research/autonomous/experiments/2827-physical-learning-without-snapshot/	8d6bc118dabc0df5740578975e7600d64d658256	3245	Local physical learning without a saved reference
+2828	research/autonomous/experiments/2828-attributed-current-eliminates-free-phase/	2d52bb988bfc3effbe1d64d1d0678d5f285cdc50	3246	Actual attributed current replaces a free solve
+2829	research/autonomous/experiments/2829-rc-before-equilibrium-attributed-evidence/	4df1429b7b7a97c140d764423df1d7ed369ad2c3	3247	Attributed current before equilibrium
+2830	research/autonomous/experiments/2830-conserved-load-replaces-a-read/	c8ea455283072f4b414225d86aefff7fb1ed5028	3248	Genuine physical conservation removes one observation
+2831	research/autonomous/experiments/2831-aggregate-rank-from-real-loads/	72a4887da71ffd56607818589b75893fe4f14b15	3249	Rank from real load changes
+2832	research/autonomous/experiments/2832-physical-node-as-hidden-equation/	0fc8137fbe32149e9ab306e27fe716c1e719dc08	3250	The live node can be the earlier equation
+2833	research/autonomous/experiments/2833-passive-isolation-vs-old-standby/	a4974be7591443bb33adc7831a10ff0aecc0c93c	3251	Passive isolation versus old standby
+2834	research/autonomous/experiments/2834-positive-transport-ready-average-bound/	7d40ec02a80eeda72c81172c821473a3102ad244	3252	Positive transport bounds hidden memory under old readiness
+2835	research/autonomous/experiments/2835-nonlinear-passive-mixed-envelope/	a46f345ff0716a05526016c63ca081c7ba7eac6f	3253	Nonlinear passive and mixed state controls
+2836	research/autonomous/experiments/2836-intermittent-signed-work-budget/	e14561f1ce3b5a83392e6e77e7e0e1e9bd02621a	3254	Minimum intermittent signed actions
+2837	research/autonomous/experiments/2837-retimed-old-work-signed-authority/	13897dea29cb0f7c5c2e7fd6456ac29968846607	3255	Real old-load windows can support timely signed acts
+2838	research/autonomous/experiments/2838-spare-power-receipt-contingency/	37ad699cecb8ffaf633552cd013dcc46a01245aa	3256	Spare power receipt and real contingent work
+2839	research/autonomous/experiments/2839-terminal-duty-physical-residual-port/	ff29356f885a7695559c92fc20439950411ae886	3257	Physical selected versus jointly ready ports
+2840	research/autonomous/experiments/2840-old-discharge-exports-readable-sign/	476989991d820bcd6cc97d7dd636b7e4547eb531	3258	Old discharge exports a readable sign
+2841	research/autonomous/experiments/2841-actual-discharge-writes-route-pose/	88caae0640661120464f715e84e14eabd4f4f10c	3259	Actual discharge can set an existing physical route
+2842	research/autonomous/experiments/2842-live-rotor-multiple-true-poses/	3e5d37163d6763b33fe024db3559d6fb297666e4	3260	One route can preserve more than one live pose
+2843	research/autonomous/experiments/2843-old-impulses-form-rotor-pose/	40a4e2b9589855e3cf52b8eb7133b0e73a0eaff3	3261	True old impulses can form usable rotor phases
+2844	research/autonomous/experiments/2844-equal-authority-retains-or-merges/	d48e57a5615efdd18c632851d2049ea66acb4a48	3262	Equal local authority still trades current and future
+2845	research/autonomous/experiments/2845-reflected-rail-observable-latent-phase/	6c850796a49ae1544f31a85ad333e6df00744bdc	3263	True rebound retains hidden orientation
+2846	research/autonomous/experiments/2846-live-hidden-phase-safe-probe/	12b4dd445c918caee977eb2f5b1b863776f45290	3264	Hidden phase can have no safe identifying intervention
+2847	research/autonomous/experiments/2847-released-old-window-probe-and-return/	90704b283ba1e6bd38ac553ab6eeca49daf6363b	3265	A true released window makes an affordable probe
+2848	research/autonomous/experiments/2848-quiet-not-a-time-lease/	b06d96f917f63d0f0931dcb9bedac6be7edd6c9f	3266	A quiet tick is not a trusted interval
+2849	research/autonomous/experiments/2849-true-closing-warning-and-rollback/	d0afcf043fcb7d4f4fcbf523f2b8261208ac9244	3267	Authentic closure notice and real rollback
+2850	research/autonomous/experiments/2850-typed-early-notice-vs-clipped-scope/	e4eb6047779041a3f6a29b6d046abac36e28de71	3268	Earlier warning can conflate real scopes
+2851	research/autonomous/experiments/2851-independent-rush-hour-first-arrival/	eb21a97fa45db6e1548c90e38e7abc24dc4951ef	3269	Independent sliding-board first arrival
+2852	research/autonomous/experiments/2852-joint-sliding-old-commitments/	7ed8e16e1fd459b314332d26ea0695b6a38ce4ea	3270	Joint physical old commitments after real parking
+2853	research/autonomous/experiments/2853-restored-endpoint-vs-continuous-old-service/	653b3677e68a586d0cea16ed25b17782c856de50	3271	Endpoint restoration versus continuous old service
+2854	research/autonomous/experiments/2854-regional-contact-physical-handoff/	da6c7af46577b4b327d2e450b9873101976d146c	3272	A real contact region permits handoff
+2855	research/autonomous/experiments/2855-true-simultaneous-point-handoff/	535ca10b74aacc6a7f0bf885441b7ba0d1516c39	3273	Synchronous endpoint swaps misstate physical handoff
+2856	research/autonomous/experiments/2856-minimum-contact-subsets-interior/	3dead76c3672b41aa221adf987b34e27d3b287cf	3274	Minimum actual contact subsets
+2857	research/autonomous/experiments/2857-held-out-fixed-inner-contact/	3e36b96ad0eaae8c433b1d7b1a7dc25260abc268	3275	Preplaced inner contact on held-out boards
+2858	research/autonomous/experiments/2858-regional-substitution-real-excursion/	bc625ccfa9ffb6921b03625db41494bd5c331db1	3276	Regional substitution under real paired work
+2859	research/autonomous/experiments/2859-real-old-hold-substitute-contention/	4097f3d334f72f05bcfd6c57ecc2f7cd2f1ccad2	3277	Supplier availability consumed by an old duty
+2860	research/autonomous/experiments/2860-earliest-route-surprise-hold/	15c03af2f2a97d2ffafb0e951cb5fc7bf72af0eb	3278	Ordinary earliest route under surprise old holds
+2861	research/autonomous/experiments/2861-old-load-forms-substitute-seat/	c9706e370ca1a5c35854892abeb5e513869c855a	3279	Old payload movement creates substitute seating
+2862	research/autonomous/experiments/2862-old-contact-first-stop/	259e581dc15c0453f96d03bddf69fc8df868782e	3280	A fixed first-contact stop under opposite requests
+2863	research/autonomous/experiments/2863-formed-grounded-bilateral-standby/	54502cc5a7498a8d7f8dc69f37c60f7e81586024	3281	Formed grounding and bilateral standby
+2864	research/autonomous/experiments/2864-inertial-substitution-residual-motion/	7ebf95ce6d9934c10858523e662d39e64a7ec30d	3282	Inertial substitution and residual motion
+2865	research/autonomous/experiments/2865-real-old-deliveries-repay-motion/	61fd291befa9d6032c5c03cddd61cf024ce8f68b	3283	Required old commitments repay residual motion
+2866	research/autonomous/experiments/2866-position-sufficient-conditional-repair/	543c1c499f6dd4003cc47b69b7960b8fbabfe155	3284	Position-sufficient repair conditional on feasibility
+2867	research/autonomous/experiments/2867-safe-admission-hidden-feasibility/	af05d377bcb2133e23a2404986c9e7e29c887ae0	3285	Safe admission exposes hidden feasibility
+2868	research/autonomous/experiments/2868-velocity-parity-and-transfer-defeat/	8ddb39fb579b8ee0b30615a45300c62b425a5ee8	3286	Velocity parity and defeat of fixed-bit transfer
+2869	research/autonomous/experiments/2869-two-position-observation-loaded-probe/	c4f3d38fc1d9a2c554772b0a0956e0953f4f652a	3287	Two position reads under real loaded probe
+2870	research/autonomous/experiments/2870-within-tick-sampling-replaces-force-receipt/	8dad415f0a557a6138f84796953e77e9c2ba1a7b	3288	Within-tick sampling under actual old load
+2871	research/autonomous/experiments/2871-formed-support-motion-and-hidden-slip/	a88251964a8b85c9f2ee321f34cfe4e00f952fae	3289	Formed support, motion and hidden slip
+2872	research/autonomous/experiments/2872-productive-load-attribution-and-staleness/	ed7fbf458d0f076595d8906ab33936720d96d1ae	3290	Productive load gives attributable evidence
+2873	research/autonomous/experiments/2873-real-interlock-under-live-old-load/	6384700988411a6fbdcef3f2cc31811f4728c493	3291	Real interlock under live old load
+2874	research/autonomous/experiments/2874-pending-carrier-instead-of-retry/	b5200d86b0271bcee18781bef6c7c11fc75308fe	3292	Pending physical carrier instead of repeated polling
+2875	research/autonomous/experiments/2875-carried-productive-intermediate/	35d368765d1b4c5f733e3b46154e02fd5837b0a5	3293	Actual partial work travels with carrier
+2876	research/autonomous/experiments/2876-final-work-as-harmless-fit-test/	755e87504abbceb1b24cb810041c4b7e27ed11a5	3294	Genuine final work as a fit test
+2877	research/autonomous/experiments/2877-common-compliant-fit-not-prediction/	9b8ca89e2691fed583cc2e1ce2bcee731e4e860a	3295	Ordinary compliant common fit
+2878	research/autonomous/experiments/2878-prior-force-bias-and-reversal/	66dd6520ef1316c4f24da2335b0dc82af5824314	3296	Old load centering under reversal
+2879	research/autonomous/experiments/2879-physical-rail-bounds-prior-bias/	19f44142b016cc7b5af85ae1a6ebcddad643e771	3297	Physical rail bounds inherited bias
+2880	research/autonomous/experiments/2880-old-margin-vs-future-task-battery/	4e14e227c3b24c7d6a6671752394cd48ce93d95f	3298	Past margin versus future task calibration
+2881	research/autonomous/experiments/2881-old-work-forms-composable-crosslinks/	57ce136eb6255ff3d8d1382f610e28b5f779b9aa	3299	Separately formed cross-links compose
+2882	research/autonomous/experiments/2882-unload-formed-true-bridge-length/	2508417e0d3ea02ecdddd2f43cca5086932367da	3300	Actual unloads and verified bridge length
+2883	research/autonomous/experiments/2883-trimmed-strip-joint-berth-loss/	f68e6667a23474b2a26a9e415d5a1c577a3251f4	3301	Passing capacity lost after trivial strip trimming
+2884	research/autonomous/experiments/2884-one-physical-passing-berth/	8f3bd836ab66f943ea6254706832e295c2138238	3302	One actual passing berth
+2885	research/autonomous/experiments/2885-three-commitments-need-passing-depth/	8e0074147571b85d1ee199c676f896a17da08250	3303	Three carriers require additional passing depth
+2886	research/autonomous/experiments/2886-old-contractual-grace-for-space/	9fad683683c2a5980fd04b8d3f3924f3c1817132	3304	Actual old contractual grace versus a berth
+2887	research/autonomous/experiments/2887-rank-compression-borrows-junction/	44bdfad6c1c9c39f5d9c2713f1b6b3e0da5ad1f2	3305	Rank compression borrows the junction
+2888	research/autonomous/experiments/2888-old-junction-spends-borrowed-slot/	8ca978735e49e0a2a81475e5cb4dffd301e70c3e	3306	Actual old traffic spends the borrowed slot
+2889	research/autonomous/experiments/2889-old-junction-coupled-shutter/	334b18cdfb813efd21ccde9df680aea0df6149cd	3307	Old occupancy genuinely exposes the final slot
+2890	research/autonomous/experiments/2890-reusing-paths-under-live-old-phase/	66062044303e5819ea0f906579893604d5b426eb	3308	Reusing exact paths under actual old phase
+2891	research/autonomous/experiments/2891-signed-operation-formed-by-old-work/	54bda28a01bc94c0fefeee6cd6c96fe1151800f8	3309	A signed operation formed by actual old work
+2892	research/autonomous/experiments/2892-true-zero-and-scope-of-old-receipt/	7311fe1402b0a915b70720054480b4e4a0dd7402	3310	True zero and the scope of old receipt
+2893	research/autonomous/experiments/2893-old-receipt-proved-by-two-real-gates/	9dbd7a8c61280f725e553944bb820ccd74dd5c1c	3311	One old receipt through two true gates
+2894	research/autonomous/experiments/2894-one-physical-route-bit/	9202847ca15a382b47b8db793a9e522a3fe14851	3312	One physical old route provenance bit
+2895	research/autonomous/experiments/2895-phase-stamp-pays-old-time/	d6c96ce40daf38deb708165d91424d554d80e9f2	3313	Physical phase stamp pays in old time
+2896	research/autonomous/experiments/2896-old-and-bit-future-side-read/	84a1127c89b0a759f10ddf7be24dbffba3b99bc4	3314	Old AND bit and genuinely later side question
+2897	research/autonomous/experiments/2897-lawful-read-spends-corrective-act/	b13299502b62f95a398e68c6cf310e8a5396db82	3315	A lawful read spends the corrective act
+2898	research/autonomous/experiments/2898-early-common-work-competes-with-read/	4960f7699c2ec98ec56cb7ff51b2226f0e362d65	3316	Real common prework can occupy the diagnostic berth
+2899	research/autonomous/experiments/2899-benign-refusal-can-spend-prefix/	b3ac623c9beafd3d9196d6e6a3749c6deaf9b386	3317	Harmless refusal can spend the prefix
+2900	research/autonomous/experiments/2900-informative-probe-vs-affordable-action/	695e08c7a63963e9922399c6e03a5d749e233f66	3318	Informative probe versus affordable action
+2901	research/autonomous/experiments/2901-formed-signed-mismatch-operation/	ac1a9af728757d38a0761e0d817d0f37071474ed	3319	Work-formed actual mismatch operation
+2902	research/autonomous/experiments/2902-time-shared-aperture-stable-window/	3e304c34a32d09cc85dc76373b586d9a3782a3d5	3320	Time-shared aperture requires stable window
+2903	research/autonomous/experiments/2903-reversible-preload-before-consumption/	d54ee02dd82a3dd34a6c735164e198308beaeb36	3321	Real preload is reversible before consumption
+2904	research/autonomous/experiments/2904-last-true-contact-commits-output/	e410025e38c698b72662a78674ffb5ae0d18a521	3322	The last true contact can commit the actual output
+2905	research/autonomous/experiments/2905-real-output-consumes-returnable-flags/	db1fc07dbcc7427a25a58f5a42b515276635895d	3323	A result consumes physically returnable flags
+2906	research/autonomous/experiments/2906-empty-seats-return-material-later/	b50ed8f55c949c67ea42e30021e87cebb3629e56	3324	Empty seats before physical return
+2907	research/autonomous/experiments/2907-true-old-transport-carries-return/	438d3341b8118ded79680ca9b5241f66de519f89	3325	Actual old transit carries a waiting flag
+2908	research/autonomous/experiments/2908-return-order-and-real-future-need/	f7ecb9bdf64965384dee493c200abb22920e76e2	3326	Return order under genuine future need
+2909	research/autonomous/experiments/2909-cheapest-prefix-can-close-next-task/	f3f1d4d078bbbc6afc17cc4a1a9ae58fa32b9e49	3327	Cheap prior work can close the next task
+2910	research/autonomous/experiments/2910-same-stock-future-phase-transfer/	d751b783a678fcef46a1472f9d9825309c53f7ab	3328	Same stock across new actual future phases
+2911	research/autonomous/experiments/2911-formed-neighbor-operations-protected-middle/	08c41c9524fe88ae370e8a5f7b71c66920e59cba	3329	Formed local operations and protected middle
+2912	research/autonomous/experiments/2912-retime-old-spatial-route-after-phase-shift/	2a475365ff0fe45310777e057001019a3aa990e8	3330	Retiming the old spatial route after phase shift
+2913	research/autonomous/experiments/2913-movable-coupler-loans-old-link/	63073c05d9d2e39ccb129b8c8361f38c045cd1a0	3331	Movable coupler loans the old link
+2914	research/autonomous/experiments/2914-old-route-carries-coupler-install/	48023b124b4accc14d9d36fc27c1d455578f65cd	3332	An old move carries the actual coupler install
+2915	research/autonomous/experiments/2915-equal-totals-different-real-roles/	cfaabe8a3f52987b300143715c4130abdc9d3ef6	3333	Equal totals hide different real roles
+2916	research/autonomous/experiments/2916-neutral-berth-preserves-delayed-choice/	48fbd64c05f5f97c1fd0afc2d6ffffa0b30b3201	3334	A neutral berth preserves delayed choice
+2917	research/autonomous/experiments/2917-neutral-options-lose-live-old-duty/	35bf83983ca702a21ed66504e9adaa801d29ded0	3335	Neutral future options can lose live old duty
+2918	research/autonomous/experiments/2918-shared-body-distinct-contact-loads/	de97c750afe1d7ac34d635599a4cd19992a13dbc	3336	One body with distinct loaded contacts
+2919	research/autonomous/experiments/2919-balance-misses-real-address/	e483ceb73b10d11bfce1bce2a36542ed59ac181d	3337	Physical balance can miss the actual address
+2920	research/autonomous/experiments/2920-shared-stock-vs-real-future-address/	02577b3f99d986c01a6aa6ec3f4fbc1f64c68448	3338	Same force stock and actual future address
+2921	research/autonomous/experiments/2921-old-work-forms-controlled-exchange/	a8bc2a68c23457bde3b9f657e0b99536ec1ede8f	3339	Old work forms a true controlled exchange
+2922	research/autonomous/experiments/2922-two-real-passes-cancel-old-phase/	715617562a3232c42b91dac3fc51d88dc5dfcd74	3340	Two actual transits cancel old phase
+2923	research/autonomous/experiments/2923-return-cargo-also-perturbs-phase/	9fa68ad80838218a8db19f0bf070f1f184e1b331	3341	The same old ride can change the operation
+2924	research/autonomous/experiments/2924-real-old-return-cancels-only-in-window/	5f54753b65472b20417b2742d49d88ff85462b83	3342	Actual old return cancels only in window
+2925	research/autonomous/experiments/2925-individually-valid-phase-windows-conflict/	98e22b83da244850c68146c1802825d4ee18f4be	3343	Individually valid phase windows can conflict
+2926	research/autonomous/experiments/2926-first-crossing-before-old-truth/	bd37548d7c1f064941efbd421a56f5ca5726ca1c	3344	First crossing before truthful old scope
+2927	research/autonomous/experiments/2927-early-scoped-bit-beats-later-receipt/	a4a1b040fd09044b08920a697e419ce405f2e2d5	3345	An early scoped bit beats a fuller late receipt
+2928	research/autonomous/experiments/2928-truthful-fork-to-fixed-detent/	325e6c39661ad49a9f1de85d5ba3ec3b5e84834f	3346	Truthful old fork into one fixed detent
+2929	research/autonomous/experiments/2929-one-bit-both-physical-phase-roles/	5d1e7c0cb3a03f9cf026d6e628e4d3960e6ea2b4	3347	One old bit for two real phase roles
+2930	research/autonomous/experiments/2930-one-bit-average-vs-guarantee/	4f1a6b94e920ab162c01afc38ceda9ea9b161450	3348	One real bit can improve average and lose guarantees
+2931	research/autonomous/experiments/2931-old-work-forms-persistent-joint-repertoire/	fd68fbf9ed99e0d7571b77925f2ac47706602cac	3349	Old work forms a persistent joint repertoire
+2932	research/autonomous/experiments/2932-later-exposure-can-reduce-repertoire/	3aba9c3d490cd120c8c160078e29bff66dfff5be	3350	Later actual exposure can reduce repertoire
+2933	research/autonomous/experiments/2933-compound-old-retool-still-loses-stock-scope/	c473dfbbbcc095be9dcc5da470c6c89418091312	3351	Real compound retooling and persistent scope
+2934	research/autonomous/experiments/2934-portable-joint-defers-real-role/	73cf8cbd25e53c0f0dffc55ba7cbb00b4f630ce2	3352	A portable joint defers actual role
+2935	research/autonomous/experiments/2935-first-use-commits-portable-joint/	48f638ba43f3c3a0e53dbe3282568f021af11b20	3353	First use commits portable joint
+2936	research/autonomous/experiments/2936-old-cargo-returns-portable-joint/	7db9b6aeb865d52d6d25799e3f875b70a2d33c9e	3354	Old cargo returns a portable joint
+2937	research/autonomous/experiments/2937-neutral-fit-deferral-matched-skip/	31398b06578e7e3e6e9cc713b7be0497ac04b35a	3355	Neutral fit deferral with matched skip
+2938	research/autonomous/experiments/2938-loaded-stroke-engages-shared-rocker/	14995eca70240e369b0700c7bd09fed3ff0e17fc	3356	Loaded stroke engages shared rocker
+2939	research/autonomous/experiments/2939-two-real-seats-not-just-free-first-engagement/	1c001f9265b4450d4a7ab53334e434e8c2a1671c	3357	Two real seats not just free first engagement
+2940	research/autonomous/experiments/2940-loaded-old-departure-unlocks-next-job/	5515937ce0693608db8a6d0160c4f1d9ed951f83	3358	Loaded old departure unlocks next job
+2941	research/autonomous/experiments/2941-old-work-shapes-new-neighbor-fixed-stronger/	38e89da9e44642a646374802bece4dc590240043	3359	Old work shapes new neighbor, fixed stronger
+2942	research/autonomous/experiments/2942-old-clearance-offcut-retains-constructive-shape/	146cd791b295a1868896de227002f1abb43fcaf9	3360	Old clearance offcut retains constructive shape
+2943	research/autonomous/experiments/2943-first-fit-changes-affordable-distinction/	0eb0838fef0189ec82584ca76f5b943e6fc65de2	3361	First fit changes affordable distinction
+2944	research/autonomous/experiments/2944-first-use-physical-detent-encodes-affordable-bit/	3ba1c9bd96812038695612457aff2899ffce9228	3362	First use sets an affordable physical detent
+2945	research/autonomous/experiments/2945-rejected-fit-is-physical-operation/	9158e1d758668c2a011a76a52a7897e29f5b2770	3363	Rejected fit is a physical operation
+2946	research/autonomous/experiments/2946-blind-physical-progress-without-contour-read/	70c953098399fe18efa4a00a3f7f76eae4d795a6	3364	Blind physical progress without contour read
+2947	research/autonomous/experiments/2947-common-preparation-under-hidden-receiver-law/	65d433d35a9638965baa8a09dc5eff2a8f6b725c	3365	Common preparation under hidden receiver law
+2948	research/autonomous/experiments/2948-loaded-fit-commits-and-protects-two-port-work/	a6ee17569815a3259cde7db69aaaa0d70a07b5d8	3366	Loaded fit commits and protects two-port work
+2949	research/autonomous/experiments/2949-rearming-does-not-authenticate-fresh-pulse/	9b3428f6f1a2eaaa51bc9bbffa24a52a469f8acc	3367	Rearming does not authenticate fresh pulse
+2950	research/autonomous/experiments/2950-required-workpiece-change-spends-local-authority/	70f5ffaf9a33a988e11bab942a262ae8efa156c3	3368	Required workpiece change spends local authority
+2951	research/autonomous/experiments/2951-two-independently-finished-bodies-form-new-link/	0a382d1e140c239c3a277a6d354c829ff0c55566	3369	Two independently finished bodies form new link
+2952	research/autonomous/experiments/2952-loaded-mismatch-selects-actual-formed-member/	d54e0ea172f684f10ea566eea9317ea5a1a458e6	3370	Loaded mismatch selects actual formed member
+2953	research/autonomous/experiments/2953-neighbor-reaction-timing-not-free-arbiter/	8541bb3f0e06ba3ab046ca526dab3c4c55b94e1a	3371	Neighbor reaction timing and real arbitration
+2954	research/autonomous/experiments/2954-old-work-creates-actually-timed-readiness/	7c97c2d055d4aef84a901dcced081e777a0aabf5	3372	Old work creates actually timed readiness
+2955	research/autonomous/experiments/2955-dormant-ordered-berth-preserves-ready-work/	36608ac87eda6f1932fd8d068e9b0eeeff5a0b45	3373	Dormant ordered berth preserves ready work
+2956	research/autonomous/experiments/2956-same-pressure-passes-refusing-head/	43b350684a369e6035f79b2d4a9ddba21009f197	3374	Same pressure can pass refusing head
+2957	research/autonomous/experiments/2957-real-shared-pressure-is-not-an-ideal-command/	f57fa04b7473b98c3f7ca6581e3a2f46f0288b64	3375	Real shared pressure is not an ideal command
+2958	research/autonomous/experiments/2958-graded-dose-distinguishes-one-versus-two-moves/	9d2b0f6b48693eedf872a031f249ec7438e1d226	3376	Graded dose distinguishes one and two moves
+2959	research/autonomous/experiments/2959-stored-dose-defers-input-not-output-peak/	6e64ee342227f3d80d7f53c74b707d55d6f06034	3377	Stored dose defers input not output peak
+2960	research/autonomous/experiments/2960-retained-pressure-can-misdirect-new-work/	bd1a3d240e141ea9afe9e9775a87e94ad95546b5	3378	Retained pressure can misdirect new work
+2961	research/autonomous/experiments/2961-old-work-forms-permutation-capability/	f864004b58151ee09324f62f6bfafef26fe33d75	3379	Old contact forms operative permutation capability
+2962	research/autonomous/experiments/2962-real-second-vacancy-vs-odd-connection/	6b6fa81d8d62c67a657956f0a064aaa83957aebb	3380	Real second vacancy versus odd connection
+2963	research/autonomous/experiments/2963-two-odd-requests-under-real-checkpoints/	8633dc7d55bd46a3e5c54330bb8fe1300e1c7616	3381	Two odd requests under real checkpoints
+2964	research/autonomous/experiments/2964-unpromised-motion-and-later-physical-audit/	87bed96ea29d17093e2b2f013d163a951d9d2997	3382	Unpromised motion and later physical audit
+2965	research/autonomous/experiments/2965-fixed-early-link-beats-portable-late-link/	025ccb079c538496283381dacd7f17b116b0c903	3383	Fixed early link beats portable late link
+2966	research/autonomous/experiments/2966-true-first-stage-isolation-makes-deferral-useful/	1f5ad65170bf6f1aa40bda2bda5a6d01311ac4e8	3384	True first-stage isolation makes deferral useful
+2967	research/autonomous/experiments/2967-targeted-read-does-not-replace-early-placement/	cfb98d35168e338585e4a1baffa86d0dd5ec19c3	3385	Targeted read does not replace early placement
+2968	research/autonomous/experiments/2968-tiny-early-mark-keeps-late-placement-options/	efe3508bb10ece130ee18cdc20cffd021d938446	3386	Tiny early mark keeps late placement options
+2969	research/autonomous/experiments/2969-older-physical-motion-traces-can-carry-useful-mark/	c1ac438603ff69b0d92575af216358500968fd1d	3387	Older motion traces can carry a useful mark
+2970	research/autonomous/experiments/2970-neutral-old-visit-can-poison-a-useful-mark/	eeb3563740593cd879bf142fa8c756de3112711b	3388	Neutral old visit can poison a useful mark
+2971	research/autonomous/experiments/2971-one-scoped-bite-and-aggregate-recover-two-work-receipts/	03f76802970b3bc159aba3e54011a6e75e09a277	3389	One scoped bite plus aggregate recovers two work receipts
+2972	research/autonomous/experiments/2972-interval-scope-changes-minimum-receipt-information/	fb2b6fe864180987e4659fe5da99c53fe38f1590	3390	Interval scope changes minimum receipt information
+2973	research/autonomous/experiments/2973-visible-ring-phase-is-not-signed-work/	f6dfa290cb6f77685d9f20ac78afcb0d79f8e66a	3391	Visible ring phase is not signed work
+2974	research/autonomous/experiments/2974-neutral-duty-overwrites-unscoped-endpoint-signs/	2b1fe47c9bb105ffa64c99d6e025d2988e50cd4f	3392	Neutral duty overwrites unscoped endpoint signs
+2975	research/autonomous/experiments/2975-actual-old-work-provides-continuous-counter-motion/	92b0b50c7db3289b8905dd8550b551676ddc6333	3393	Actual old work provides continuous counter-motion
+2976	research/autonomous/experiments/2976-alternative-old-route-carries-correction/	cd601988ab3950c02a4649cf704fa20859e8561b	3394	Actual alternate old route carries correction
+2977	research/autonomous/experiments/2977-locally-right-route-may-lose-later-old-duty/	e67e59b122af0c38b9830ed3fcd1cdd7ba84f053	3395	Locally right route may lose later old duty
+2978	research/autonomous/experiments/2978-first-delivery-can-leave-deferred-physical-side-effect/	679effc96f719f656cc1c8156705f9d1eabc1fff	3396	First delivered cargo leaves deferred physical side effect
+2979	research/autonomous/experiments/2979-escrow-occupies-next-old-cradle/	8b3435f37319c23dcf7da3af93882db00b33db01	3397	Escrow occupies next old cradle
+2980	research/autonomous/experiments/2980-actual-next-cart-supplies-transient-custody/	8f178c3d843fb0db3d389ba3a2e7b23304c43490	3398	Actual next cart supplies transient custody
+2981	research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/	e00d8f969fa9c9a067e111384c5aaa730e6590bd	3399	Work-formed docking expands matching scope
+2982	research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/	23a0bb90907cacfc78924d7f032e3c63f81b5a02	3400	Supported carriage makes some matching moves real
+2983	research/autonomous/experiments/2983-visible-dock-does-not-release-backing/	6037cfc398ea1b366b4c60be20daa4a1b2cef942	3401	Visible dock does not release backing
+2984	research/autonomous/experiments/2984-native-rated-beam-load-handoff/	b83d51449bc629268023401a0138cf66b8610a74	3402	Rated older beam takes actual curing load
+2985	research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/	a957fcca1aa1d1597f38c1fa5470318fc4b0926b	3403	Shared bearing defeats immediate contingent reserve
+2986	research/autonomous/experiments/2986-native-loaded-sliding-support/	47976d73e774f901f620f72295cc7a8b6c8d2060	3404	Rated sliding bearing preserves actual immediate work
+2987	research/autonomous/experiments/2987-native-co-laid-continuous-bearing/	862b2f68a053f1c77d4a5209c33c35d47840cc81	3405	Ordinary old travel co-lays continuous bearing
+2988	research/autonomous/experiments/2988-native-co-laid-junction-composition/	e7eb97e3de46da3e5f7127732956a1e37b022829	3406	Individually rated co-laid supports fail at shared junction
+2989	research/autonomous/experiments/2989-native-progressive-seam-bearing/	647162f07bbe34f368aa227e44b7c63ff17a4330	3407	Complementary passive profiles need real registration
+2990	research/autonomous/experiments/2990-native-common-cam-terminal-custody/	d6ff598025a3fbeba0025f9a8a9f154e67e3d6b4	3408	Common follower solves relative skew not terminal custody
+2991	research/autonomous/experiments/2991-native-order-alias-role-repair/	a73697c1c23c548af8a224bd784c37bafe660370	3409	Lost order separates role service from named repair
+2992	research/autonomous/experiments/2992-native-correction-post-motion-observation/	93893b34571bb89e0b5b59ae5c31bc0e7121dc76	3410	Useful corrective motion produces its own evidence
+2993	research/autonomous/experiments/2993-native-local-reversible-order-key/	8f72a3d8e376341bfa4da6eee2e39d872221abcd	3411	Three-state local key carries order but short training does not choose it
+2994	research/autonomous/experiments/2994-native-cycle-cut-local-register/	725480a438a41ead2dc743a2e5b1b56572c344f8	3412	Three measured rails give exact local permutation record
+2995	research/autonomous/experiments/2995-native-live-register-cut-side/	9f305fbbae4d2be5876859553e98719408670f1e	3413	Live tree exchange requires one real side cue
+2996	research/autonomous/experiments/2996-native-late-slide-parity-conjugation/	9de459ad74ca363b8ae7bec5bb134b9ad8d89115	3414	Genuine slide parity and a transported pair recover late order
+2997	research/autonomous/experiments/2997-native-unknown-cut-region-quotient/	5d80b5096db0dec4e28f4d8e6bb1c6c597add60e	3415	Unknown live cut choices fit a region quotient
+2998	research/autonomous/experiments/2998-native-known-side-staging-restoration/	92ce213ad2cc84fc6a4e0a90d9b9578e2b818bc0	3416	Physical parking substitutes for side read but may destroy return
+2999	research/autonomous/experiments/2999-native-actual-dispatch-retie-evidence/	51489b6a4a0a8f0ceaef7813676ed057fefa7523	3417	Actual dispatch replaces staging only before its receipt goes stale
+3000	research/autonomous/experiments/3000-native-two-retie-parity-composition/	72f4e18429d00ed0b262d8051f977c07d53270b1	3418	Two live reties expose limit of one trusted late parity

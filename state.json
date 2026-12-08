@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "bjoern-janson/hexcore",
+    "commit": "d41c487a34292313ca15a71100c0d4a99352a137",
+    "experiments_tree": "1680aa1849eaa472af5fb499814a8fda72fea968",
+    "ledger_blob": "44fc7e448f28941f47679963a19465d87df66fa5",
+    "latest_study": 3383
+  },
+  "coverage": {
+    "indexed": 3383,
+    "readme_reviewed": 22,
+    "full_original_replays": 0,
+    "unreviewed": 3361,
+    "reviewed_ids": [
+      1,
+      2,
+      3,
+      7,
+      25,
+      28,
+      77,
+      535,
+      614,
+      653,
+      1012,
+      1014,
+      1565,
+      1983,
+      2064,
+      2065,
+      2066,
+      3153,
+      3289,
+      3299,
+      3300,
+      3383
+    ]
+  },
+  "investigations": [
+    {
+      "id": "FB-001",
+      "status": "completed-scoped-result",
+      "pages": [
+        3299,
+        3300
+      ],
+      "checks": 53248,
+      "mismatches": 0,
+      "result": "investigations/FB-001/RESULT.md"
+    },
+    {
+      "id": "FB-002",
+      "status": "completed-scope-defeat",
+      "pages": [
+        535,
+        1014,
+        1565,
+        1983,
+        3300
+      ],
+      "checks": 1032,
+      "mismatches": 0,
+      "result": "investigations/FB-002/RESULT.md"
+    },
+    {
+      "id": "FB-003",
+      "status": "proposed",
+      "question": "Which efficiently recognizable residual structures permit an exact original-budget encoder under composition? Benchmark against Schaefer CSP classes, treewidth/acyclic incidence structure, and ordinary constraint solvers; no extra information or observation authority."
+    }
+  ],
+  "next_unreviewed_id": 4,
+  "automatic_work": false,
+  "other_repositories_modified": false
+}
