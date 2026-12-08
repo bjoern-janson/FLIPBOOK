@@ -28,6 +28,10 @@ See [FB-003](investigations/FB-003/RESULT.md). The construction is an independen
 
 FB-004 matches clauses to distinct owner variables, translates local NAE constraints into directed opposite-color witness edges, and uses even simple cycles plus reverse traversal to construct the coloring. The full degree-three theorem follows from Hall's incidence count; the same interface applies beyond degree three wherever a clause-covering matching exists. 459/459 eligible finite checks agreed. Known RST even-cycle decision theorem is imported, not implemented. A Fano core can remain matchable yet become a proper attached obstruction at degree four. See [FB-004](investigations/FB-004/RESULT.md).
 
+## Turn 3 — completed
+
+FB-005 flips a failed clause-covering matching into a localization tool: start from unmatched clauses, take their alternating closure, then keep the residual exact problem inside that closure. The matched exterior is handled by terminal cycle geometry and reverse traversal. If the exterior accepts, every valid core coloring extends, with no need for a specially chosen core solution. 1,039/1,039 small comparisons, 1,049 closure checks, 3,271 verified lifts, no invalid lifts. The 10 large constructed fixtures are not independently exhaustive original-input comparisons. Largest fixture 133 variables with a five-variable core. See [FB-005](investigations/FB-005/RESULT.md). Standard matching decomposition and known even-cycle theory underlie this result; no novelty claim.
+
 ## Next turn
 
-[FB-005](investigations/FB-005/PROTOCOL.md) freezes the alternating-closure hard-core hypothesis, using conventional matching decomposition rather than adding a mechanism. Test exactness and all core witness extensions; no unpriced oracle or P=NP claim. No new agents or schedule.
+FB-006 (proposed): isolate whether the count of unmatched clauses, rather than the size of their closure, can control the computational cost. A small unmatched count need not imply a small closure. Prove/check that boundary first and search the relevant parameterized literature. The wheel must move an actual mathematical question, not simply generate a new metaphor. No scheduled execution or change to other projects.

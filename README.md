@@ -26,6 +26,8 @@ The two new investigations use deliberately simplified finite coding models. Eac
 
 - **[FB-004](investigations/FB-004/RESULT.md)** — clause-covering matching yields a directed even-cycle and reverse-traversal interface beyond degree-three restrictions; 459/459 eligible small cases checked. The known polynomial even-cycle backend is not implemented.
 
+- **[FB-005](investigations/FB-005/RESULT.md)** — maximum-matching alternating closure isolates an exact overconstrained core. Outside constraints are decided by terminal-cycle geometry, and every valid core coloring extends if that exterior criterion passes. 1,039 small exact comparisons, 1,049 closure checks and 3,271 verified lifts; 10 larger constructed tail checks. The core stays five vertices at 133 total in the designed families. Exponential cost can remain in the core.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.

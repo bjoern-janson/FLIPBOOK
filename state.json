@@ -95,8 +95,22 @@
     },
     {
       "id": "FB-005",
-      "status": "frozen",
-      "question": "Can a maximum matching isolate its entire overconstrained alternating closure as an exact hard core, with all remaining constraints satisfiable by directed traversal to core vertices or independently tested terminal cycles?"
+      "status": "completed-exact-decomposition",
+      "result": "investigations/FB-005/RESULT.md",
+      "small_exact_checks": 1039,
+      "small_agreement": 1039,
+      "closure_checks": 1049,
+      "core_witness_lifts": 3271,
+      "invalid_lifts": 0,
+      "large_constructed_checks": 10,
+      "largest_constructed_vertices": 133,
+      "largest_constructed_core": 5,
+      "polynomial_even_cycle_backend": "known theorem; not implemented"
+    },
+    {
+      "id": "FB-006",
+      "status": "proposed",
+      "question": "Does small maximum matching deficiency permit efficient exact NAE solving, even when the alternating core is large? First construct a connected balanced 3-regular 3-uniform family plus one extra triple to demonstrate the core-size obstruction; compare known parameterized NAE-SAT and directed-partition literature. Do not equate deficiency with core size or transfer CNF-SAT parameter bounds without proof."
     }
   ],
   "next_unreviewed_id": 4,
@@ -104,8 +118,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 2,
-    "last_result": "investigations/FB-004/RESULT.md",
-    "next": "FB-005"
+    "completed_turns": 3,
+    "last_result": "investigations/FB-005/RESULT.md",
+    "next": "FB-006"
   }
 }
