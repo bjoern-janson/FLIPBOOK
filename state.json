@@ -233,8 +233,61 @@
     },
     {
       "id": "FB-012",
+      "status": "completed-staged-policy-ablation",
+      "result": "investigations/FB-012/RESULT.md",
+      "fixtures": 221,
+      "reference": 189,
+      "independent_literal": 138,
+      "unreferenced_medium": 32,
+      "budgeted_runs": 1547,
+      "solver_invocations": 1659,
+      "arms": {
+        "A": {
+          "resolved": 210,
+          "work": 2291407
+        },
+        "B": {
+          "resolved": 217,
+          "work": 1924236
+        },
+        "C": {
+          "resolved": 217,
+          "work": 1942410
+        },
+        "R": {
+          "resolved": 210,
+          "work": 2495844
+        },
+        "PB": {
+          "resolved": 217,
+          "work": 1908918
+        },
+        "PC": {
+          "resolved": 217,
+          "work": 1924436
+        },
+        "G": {
+          "resolved": 217,
+          "work": 1896766
+        }
+      },
+      "prefix_resolved": 193,
+      "prefix_unknown": 28,
+      "wrong_known": 0,
+      "invalid_witness": 0,
+      "paired_disagreement": 0,
+      "PB_A_all": 0.8330767951743187,
+      "PB_A_common": 1.2207519608156006,
+      "PB_A_median": 1.0023405508306285,
+      "PB_B_all": 0.9920394379899347,
+      "G_PB_all": 0.9936340900971126,
+      "decision": "A remains default; PB useful experimental specialization; do not make gate permanent",
+      "replay": "fresh committed replay matched three stored files; optional policy module matched all 884 staged outputs; Code Mode with import shim, not separately executed Node"
+    },
+    {
+      "id": "FB-013",
       "status": "proposed",
-      "question": "Can demand-driven structural search retain the six additional capped resolutions without charging full preprocessing to easy instances? Freeze a new held-out mixed cohort and a fixed bounded A-prefix then conditional B/C fallback, charging all repeated work and verification. Compare equal-budget full A/B/C, prefix-restart A control, and cheap structural gate versus no gate. Require real gains over simple scheduling, not merely a predictor or retrospective oracle. Investigate conventional component decomposition and CDCL baselines before making practical speed claims."
+      "question": "Can a representation switch reuse a sound residual search frontier instead of discarding the prefix's computation? Compare resumable A, charged restart PB, and a residual-transfer hybrid preserving every unexplored branch and lifting witnesses to original pins. Derive and verify the frontier invariant before optimizing. Use fresh fixed cases and all work charges; retain negative result if frontier retention or copying costs erase savings. Established incremental/inprocessing techniques are mandatory calibration. Separate future controlled evaluation of the Wheel as a research-selection method from solver evaluation."
     }
   ],
   "next_unreviewed_id": 4,
@@ -242,8 +295,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 9,
-    "last_result": "investigations/FB-011/RESULT.md",
-    "next": "FB-012"
+    "completed_turns": 10,
+    "last_result": "investigations/FB-012/RESULT.md",
+    "next": "FB-013"
   }
 }
