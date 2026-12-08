@@ -28,6 +28,9 @@ The two new investigations use deliberately simplified finite coding models. Eac
 
 - **[FB-005](investigations/FB-005/RESULT.md)** — maximum-matching alternating closure isolates an exact overconstrained core. Outside constraints are decided by terminal-cycle geometry, and every valid core coloring extends if that exterior criterion passes. 1,039 small exact comparisons, 1,049 closure checks and 3,271 verified lifts; 10 larger constructed tail checks. The core stays five vertices at 133 total in the designed families. Exponential cost can remain in the core.
 
+- **[FB-006](investigations/FB-006/RESULT.md)** — deficiency one can encompass the entire alternating core, arbitrarily large, whether satisfiable or not. 198/198 matching trials on 22 constructed inputs (maximum 519 variables) and 223,858 proper Hall subsets checked; only seven small full exhaustive decisions. This refutes a core-size implication, not parameterized tractability.
+- **[FB-007](investigations/FB-007/RESULT.md)** — bounded frontier DP on a directed acyclic owner graph, with unmatched and feedback-cut clauses retained as explicit boundary conditions. Exact XP algorithm in deficiency + directed feedback cut size. 13,608/13,608 pinned-DAG comparisons, 1,032/1,032 small full inputs, and 14/14 designed ring/Fano-ring family inputs (three independently exhaustive). The 512-variable positive fixture required four pin trials and 513 frontier calls with its supplied two-vertex cut; no general speedup or small-cut promise.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.

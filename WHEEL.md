@@ -32,6 +32,14 @@ FB-004 matches clauses to distinct owner variables, translates local NAE constra
 
 FB-005 flips a failed clause-covering matching into a localization tool: start from unmatched clauses, take their alternating closure, then keep the residual exact problem inside that closure. The matched exterior is handled by terminal cycle geometry and reverse traversal. If the exterior accepts, every valid core coloring extends, with no need for a specially chosen core solution. 1,039/1,039 small comparisons, 1,049 closure checks, 3,271 verified lifts, no invalid lifts. The 10 large constructed fixtures are not independently exhaustive original-input comparisons. Largest fixture 133 variables with a five-variable core. See [FB-005](investigations/FB-005/RESULT.md). Standard matching decomposition and known even-cycle theory underlie this result; no novelty claim.
 
+## Turn 4 — completed
+
+FB-006 flips a small unmatched-clause count into a counterexample to small-core intuition. Balanced connected cyclic triples plus one extra triple force the whole alternating closure at deficiency one; a Fano-plus-ring contrast does likewise for unsatisfiability. 198 matching/closure trials; 223,858 proper Hall subset checks; largest constructed core 519. These are explicit easy families, not a proof of hardness at deficiency one. See [FB-006](investigations/FB-006/RESULT.md).
+
+## Turn 5 — completed
+
+FB-007 changes the representation of the retained core from all color assignments to an active frontier of color obligations. After retaining the exceptional clauses induced by the unmatched clauses and a directed feedback cut, the remainder is a DAG. Process earliest demand first; same-color arrivals merge, contrary arrivals reject, and past vertices cannot reappear. Exact XP bound in d+t. 13,608/13,608 DAG pin comparisons, 1,032/1,032 small full comparisons, 14/14 designed family verdicts, including only three independent full truth tables in the family cohort. The 512-variable ring used 513 frontier calls and four pin trials with a supplied two-vertex cut; this is a designed favorable case, not a general performance claim. The triangle foil defeats independent path reasoning. See [FB-007](investigations/FB-007/RESULT.md).
+
 ## Next turn
 
-FB-006 (proposed): isolate whether the count of unmatched clauses, rather than the size of their closure, can control the computational cost. A small unmatched count need not imply a small closure. Prove/check that boundary first and search the relevant parameterized literature. The wheel must move an actual mathematical question, not simply generate a new metaphor. No scheduled execution or change to other projects.
+FB-008 (proposed): use existing even-cycle tractability and global color complement symmetry to eliminate terminal SCCs that have no or only one genuine boundary vertex. Prove exact replacement and witness lift, retain all external incidences and exceptional constraints, and test the multi-boundary defeat. Aim to shrink the feedback cut without changing the problem. No automatic task and no change to other projects.

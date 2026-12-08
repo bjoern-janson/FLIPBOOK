@@ -109,8 +109,37 @@
     },
     {
       "id": "FB-006",
+      "status": "completed-scope-defeat",
+      "result": "investigations/FB-006/RESULT.md",
+      "constructed_families": 22,
+      "matching_trials": 198,
+      "matching_agreement": 198,
+      "small_literal_checks": 7,
+      "proper_hall_subsets_checked": 223858,
+      "proper_hall_violations": 0,
+      "largest_core": 519,
+      "deficiency": 1
+    },
+    {
+      "id": "FB-007",
+      "status": "completed-exact-conditional-algorithm",
+      "result": "investigations/FB-007/RESULT.md",
+      "dag_checks": 13608,
+      "dag_agreement": 13608,
+      "full_small_checks": 1032,
+      "full_small_agreement": 1032,
+      "large_constructed_checks": 14,
+      "large_agreement": 14,
+      "large_independent_literal": 3,
+      "unresolved": 0,
+      "mismatches": 0,
+      "largest_core": 519,
+      "complexity": "XP n^{O(d+t)} for matching deficiency d and directed feedback cut size t; not FPT; no general polynomial bound"
+    },
+    {
+      "id": "FB-008",
       "status": "proposed",
-      "question": "Does small maximum matching deficiency permit efficient exact NAE solving, even when the alternating core is large? First construct a connected balanced 3-regular 3-uniform family plus one extra triple to demonstrate the core-size obstruction; compare known parameterized NAE-SAT and directed-partition literature. Do not equate deficiency with core size or transfer CNF-SAT parameter bounds without proof."
+      "question": "Can terminal SCCs with at most one externally constrained boundary vertex be eliminated exactly without cutting their internal cycles? Exploit global two-color complement symmetry and the known even-simple-cycle criterion. Preserve every exceptional clause, count every external incidence/pin, compare standard one-vertex separator/CSP decomposition and arbitrary multi-portal cases. Test whether this reduces required feedback cuts; then isolate multi-portal parity coupling."
     }
   ],
   "next_unreviewed_id": 4,
@@ -118,8 +147,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 3,
-    "last_result": "investigations/FB-005/RESULT.md",
-    "next": "FB-006"
+    "completed_turns": 5,
+    "last_result": "investigations/FB-007/RESULT.md",
+    "next": "FB-008"
   }
 }
