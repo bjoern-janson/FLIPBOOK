@@ -1,0 +1,25 @@
+# FB-008 — One-variable joints let matchable cyclic blocks compose
+
+## Result
+
+1032/1032 small literal comparisons agreed. 646 small fixtures had all clause blocks matchable; 386 used marked local exhaustive fallback for at least one unmatchable block. 1056/1056 block partitions passed. 1046 full positive assignments were verified, with 0 invalid lifts. 24/24 designed glued-block cases agreed, of which 6 were independently exhaustively checked; larger positives have checked full witnesses and larger negatives contain the explicit Fano obstruction. At most 7 variables per local block in the designed cohort, up to 388 variables and 127 unmatched clauses globally. 21 glued cases had every block matchable despite global deficiency. First discrepancy: null.
+
+Two-portal defeat: the left module projects to 00, 11, the right to 01, 10 on their shared pair. Both separately matchable and satisfiable, but the union is unsatisfiable and is one primal block. No replacement by independent feasibility bits at two portals.
+
+[Protocol](PROTOCOL.md) · [Raw](RAW.csv) · [Summary](SUMMARY.json). Executed in JavaScript Code Mode; `node investigations/FB-008/replay.cjs --check` is the standalone replay entry point and was not separately executed. The finite even-cycle enumerator is not the known polynomial RST backend.
+
+## Exact theorem
+
+For a positive NAE-3 formula, each clause induces a triangle in its primal graph. A triangle belongs to one biconnected block; assigning each complete clause to that block gives a partition of clauses. Standard block-cut structure gives a forest of blocks and articulation variables, with different blocks meeting in at most one variable. If the full formula is satisfiable, each block is. Conversely, choose any solution of each block, root each block-cut tree, and visit its blocks from the root outward. A newly visited block shares exactly one already assigned articulation variable (or none at a root). Complement the entire local solution if necessary to agree at that variable. NAE is complement invariant; no internal clause changes truth. The lifted assignment satisfies every original clause. Isolated variables may take either color. This establishes exact equivalence without claiming all local solutions glue unmodified. At a single portal, satisfiability is the entire extension relation, since the two complementary solutions realize both colors.
+
+When every clause block has a clause-covering incidence matching, FB-004's owner graph, terminal even simple cycles, and reverse witness traversal decide and construct each local solution in polynomial time using the known even-cycle theorem. Tarjan decomposition, matching and block-tree traversal are polynomial; the combined algorithm need not solve a global matching deficit. An unmatchable block is outside this sufficient class, not an automatic rejection. The executable small fallback is exact enumeration, not part of the polynomial claim.
+
+## Defeat of global deficiency as a necessary condition
+
+The K4 block (all four distinct triples on four vertices) has a perfect incidence matching and exactly the 2+2 colorings. A full Fano block also has a perfect matching but no valid coloring. Glue k balanced blocks along one-variable joints in a tree. The number of clauses is the sum of local variable counts; distinct global variables are fewer by k-1. Global maximum matching covers all global variables: take a perfect matching in the first block and each subsequent block's perfect matching minus the clause matched to its shared articulation. Consequently global deficiency is exactly k-1. Nevertheless each block is independently decidable; all satisfiable blocks glue. The designed star and chain cases grow the global deficiency and size while the largest individual block remains four (seven with Fano). This does not establish a bound in total deficiency or a speed advantage against a practical solver.
+
+## Two portals carry real information
+
+The Fano-minus-edge equality gadget in FB-003 enforces equality of its three missing-edge terminals. Another copy plus a triple on two of those terminals and a private vertex forces the private vertex to be opposite to the terminals. Identifying one terminal and that private vertex with the first block's selected pair gives conflicting parity requirements. The projection is exact, both local sides individually satisfiable, the union unsatisfiable. One shared color is pure complement freedom; two shared colors can encode a relation. This is a genuine logical boundary, not a sensor or resource change.
+
+Standard structural CSP decomposition (https://ijcai.org/proceedings/2005/34), matching, complement symmetry and known directed partition/even-cycle theory (https://arxiv.org/abs/1707.09349, https://arxiv.org/abs/math/9911268) underlie this result. No novelty or P=NP claim. Next: test whether matching slack at a multi-portal boundary makes its complete relative-color relation efficiently queryable without cutting cycles. Do not equate constant-size boundary with a cheaply computable relation.
