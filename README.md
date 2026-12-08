@@ -39,6 +39,8 @@ The two new investigations use deliberately simplified finite coding models. Eac
 
 - **[FB-012](investigations/FB-012/RESULT.md)** — charged pre-solve portfolio on 221 held-out/calibration inputs, seven arms and 1,659 actual solver invocations. Ordinary A resolves 210; permanent B/C and staged PB/PC/G each resolve 217; restart A resolves 210. 193 finish before switching. PB/A aggregate charged work 0.833 (including caps), common resolved 1.221, median 1.00234. PB/B aggregate 0.992; crude gate improves aggregate by only 0.64% over PB without adding resolutions. No wrong known verdicts, invalid witnesses or disagreements; 32 unreferenced medium cases. Existing pre-solvers/portfolios, not a novelty or research-method validation claim. Default A retained; PB experimental. Fresh replay matched all three data files, and standalone policy module matched all 884 staged outputs in Code Mode.
 
+- **[FB-013](investigations/FB-013/RESULT.md)** — exact live-search cube frontier, checked on 6,192 small tests (3,973 pauses, 5,871 cubes, 49,424 root-domain assignments, no lost solutions/overlap). On 221 fresh/calibration inputs, A/U/TA resolve 210, B/RB 217, TB 213. TB uses 1.143 times RB all-cap work and loses four of its resolutions without gains. Readback reproduced all four data files. Restart dominates this transfer on the cohort; no permanent transfer. Pin contraction can change quotient block structure and repeated cube solves duplicate work. Established cube-and-conquer/inprocessing calibration; no general speed or novelty claim.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.

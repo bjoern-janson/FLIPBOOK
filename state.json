@@ -286,8 +286,74 @@
     },
     {
       "id": "FB-013",
+      "status": "completed-scope-defeat",
+      "result": "investigations/FB-013/RESULT.md",
+      "audit": {
+        "cases": 6192,
+        "paused": 3973,
+        "cubes": 5871,
+        "pending_siblings": 1898,
+        "root_assignments_checked": 49424,
+        "root_satisfying_assignments": 15790,
+        "overlap": 0,
+        "missing_solution": 0,
+        "wrong": 0,
+        "invalid_witness": 0
+      },
+      "fixtures": 221,
+      "reference": 189,
+      "independent_literal": 138,
+      "unreferenced_medium": 32,
+      "budgeted_runs": 1326,
+      "arms": {
+        "A": {
+          "resolved": 210,
+          "work": 2506649
+        },
+        "B": {
+          "resolved": 217,
+          "work": 2144750
+        },
+        "U": {
+          "resolved": 210,
+          "work": 2516209
+        },
+        "RB": {
+          "resolved": 217,
+          "work": 2238977
+        },
+        "TA": {
+          "resolved": 210,
+          "work": 2587647
+        },
+        "TB": {
+          "resolved": 213,
+          "work": 2558906
+        }
+      },
+      "same_prefix": 221,
+      "pauses": 33,
+      "exported_cubes": 231,
+      "TB_dispatches": 91,
+      "export_work_per_transfer_arm": 9697,
+      "wrong_known": 0,
+      "invalid_witness": 0,
+      "paired_disagreement": 0,
+      "TB_RB_all": 1.1428907041028114,
+      "TB_RB_common": 1.02849265829201,
+      "restart_only": [
+        "random:64:11",
+        "chain:112",
+        "fano-ring:80",
+        "fano-ring:320"
+      ],
+      "replay": "fresh committed replay matched four evidence files in Code Mode with Node import shims; actual Node not separately executed",
+      "decision": "retain exact frontier invariant; decline permanent cube transfer; A default, restart B experimental"
+    },
+    {
+      "id": "FB-014",
       "status": "proposed",
-      "question": "Can a representation switch reuse a sound residual search frontier instead of discarding the prefix's computation? Compare resumable A, charged restart PB, and a residual-transfer hybrid preserving every unexplored branch and lifting witnesses to original pins. Derive and verify the frontier invariant before optimizing. Use fresh fixed cases and all work charges; retain negative result if frontier retention or copying costs erase savings. Established incremental/inprocessing techniques are mandatory calibration. Separate future controlled evaluation of the Wheel as a research-selection method from solver evaluation."
+      "question": "Can absolute pins be handled at their original local boundaries rather than globally identified into one representative, preserving the original articulation decomposition? Derive an exact bottom-up two-state boundary relation per block with pins local; use complement only when permitted by absolute pins. Compare against conventional block-cut tree CSP DP and original signed contraction, charge decomposition, all local queries, and witness lift. First show whether four pinned variables can merge arbitrarily many independent blocks under global identification and isolate the precise structural loss. Use held-out pinned block chains and stars plus ordinary mixed controls. Do not equate correctness or more blocks with speed. Test only if distinct gain beyond familiar separator methods; no new permanent mechanisms or general P=NP claim."
     }
   ],
   "next_unreviewed_id": 4,
@@ -295,8 +361,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 10,
-    "last_result": "investigations/FB-012/RESULT.md",
-    "next": "FB-013"
+    "completed_turns": 11,
+    "last_result": "investigations/FB-013/RESULT.md",
+    "next": "FB-014"
   }
 }

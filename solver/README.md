@@ -13,3 +13,7 @@ The work metric is an explicit event proxy, not time or machine instructions. Th
 ## Experimental demand-driven policy
 
 `require("./policy.cjs").staged(input, "PB")` runs a charged A prefix and B fallback, with the frozen default 120,000-unit cap. R (A restart), PC (C fallback) and G (count gate) are experimental controls. The [FB-012 benchmark](../investigations/FB-012/RESULT.md) found equal staged and permanent structural coverage, but only marginal aggregate improvement over permanent B and additional common-case overhead vs A. Default CLI remains A/B/C. Use PB only experimentally. The committed policy was checked against all 884 staged records in Code Mode; Node command not separately executed.
+
+## Experimental residual frontier
+
+`require("./frontier.cjs").live(input, "TB")` exports the exact remaining search under a charged budget and solves cubes with B. U resumes ordinary search, RB restarts B, TA exports to A. [FB-013](../investigations/FB-013/RESULT.md) validated correctness but found transfer inferior to restart in coverage and total work. Retained as experimental/reproducible evidence, not the default. Actual Node not independently tested.
