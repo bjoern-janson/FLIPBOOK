@@ -24,6 +24,10 @@ Use these five moves without adding agents, orchestration, scoring systems, or a
 
 See [FB-003](investigations/FB-003/RESULT.md). The construction is an independent reconstruction of an already known hardness boundary, not a novelty claim. The wheel's usefulness as a research-selection method is not established by this one turn; compare its future choice quality with ordinary literature-driven research at similar effort.
 
+## Turn 2 — completed
+
+FB-004 matches clauses to distinct owner variables, translates local NAE constraints into directed opposite-color witness edges, and uses even simple cycles plus reverse traversal to construct the coloring. The full degree-three theorem follows from Hall's incidence count; the same interface applies beyond degree three wherever a clause-covering matching exists. 459/459 eligible finite checks agreed. Known RST even-cycle decision theorem is imported, not implemented. A Fano core can remain matchable yet become a proper attached obstruction at degree four. See [FB-004](investigations/FB-004/RESULT.md).
+
 ## Next turn
 
-Read the known constructive results for positive NAE-3-SAT with at most three occurrences per variable. Reproduce the algorithm, price it, and identify the structural reason the fourth occurrence permits hard global dependencies. A genuine new direction must survive the same-model cost and correctness checks. No change to Hexcore or H-RSI; no scheduled execution.
+[FB-005](investigations/FB-005/PROTOCOL.md) freezes the alternating-closure hard-core hypothesis, using conventional matching decomposition rather than adding a mechanism. Test exactness and all core witness extensions; no unpriced oracle or P=NP claim. No new agents or schedule.

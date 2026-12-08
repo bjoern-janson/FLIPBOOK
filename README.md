@@ -24,6 +24,8 @@ The two new investigations use deliberately simplified finite coding models. Eac
 
 - **[FB-003](investigations/FB-003/RESULT.md)** — the Fano obstruction becomes a three-terminal equality gadget; sparse local degree-four linear instances still encode the unrestricted bicoloring problem. 1,032 structural checks and 1,030 positive witness lifts passed; full generic solver batch timed out and the amended run left 14 of 20 unresolved. Known hardness boundary, not a new priority claim.
 
+- **[FB-004](investigations/FB-004/RESULT.md)** — clause-covering matching yields a directed even-cycle and reverse-traversal interface beyond degree-three restrictions; 459/459 eligible small cases checked. The known polynomial even-cycle backend is not implemented.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.

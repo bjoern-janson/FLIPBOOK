@@ -85,8 +85,18 @@
     },
     {
       "id": "FB-004",
-      "status": "proposed",
-      "question": "Reconstruct the polynomial maximum-degree-three positive NAE-3-SAT algorithm and isolate the precise structural operation that fails at degree four. Compare against established literature, preserve the same exact input and output contract."
+      "status": "completed-calibration",
+      "result": "investigations/FB-004/RESULT.md",
+      "eligible_small_checks": 459,
+      "agreement": 459,
+      "mismatches": 0,
+      "large_structural_only": 2,
+      "polynomial_even_cycle_backend": "known theorem; not implemented"
+    },
+    {
+      "id": "FB-005",
+      "status": "frozen",
+      "question": "Can a maximum matching isolate its entire overconstrained alternating closure as an exact hard core, with all remaining constraints satisfiable by directed traversal to core vertices or independently tested terminal cycles?"
     }
   ],
   "next_unreviewed_id": 4,
@@ -94,8 +104,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 1,
-    "last_result": "investigations/FB-003/RESULT.md",
-    "next": "FB-004"
+    "completed_turns": 2,
+    "last_result": "investigations/FB-004/RESULT.md",
+    "next": "FB-005"
   }
 }
