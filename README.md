@@ -18,6 +18,12 @@ Source: [Hexcore at the frozen Study 3383 checkpoint](https://github.com/bjoern-
 
 The two new investigations use deliberately simplified finite coding models. Each is mathematically related to established graph/hypergraph coloring and coding theory. No novelty or P versus NP breakthrough claimed. Native JavaScript computations ran and are archived; independently rerun the Node.js wrappers with `--check`.
 
+## The wheel
+
+[The wheel](WHEEL.md) is a short two-sided research loop that turns a result or defeat into an explicit construction and then into a sharper next question.
+
+- **[FB-003](investigations/FB-003/RESULT.md)** — the Fano obstruction becomes a three-terminal equality gadget; sparse local degree-four linear instances still encode the unrestricted bicoloring problem. 1,032 structural checks and 1,030 positive witness lifts passed; full generic solver batch timed out and the amended run left 14 of 20 unresolved. Known hardness boundary, not a new priority claim.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.

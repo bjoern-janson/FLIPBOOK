@@ -65,11 +65,37 @@
     },
     {
       "id": "FB-003",
+      "status": "completed-calibration-and-scope-defeat",
+      "pages": [
+        25,
+        28,
+        535,
+        1014,
+        1565,
+        1983
+      ],
+      "result": "investigations/FB-003/RESULT.md",
+      "structural_checks": 1032,
+      "positive_witness_lifts": 1030,
+      "generic_solver_selected": 20,
+      "generic_agreement": 6,
+      "generic_unresolved": 14,
+      "generic_skipped": 1012,
+      "first_full_batch": "execution-timeout-no-results"
+    },
+    {
+      "id": "FB-004",
       "status": "proposed",
-      "question": "Which efficiently recognizable residual structures permit an exact original-budget encoder under composition? Benchmark against Schaefer CSP classes, treewidth/acyclic incidence structure, and ordinary constraint solvers; no extra information or observation authority."
+      "question": "Reconstruct the polynomial maximum-degree-three positive NAE-3-SAT algorithm and isolate the precise structural operation that fails at degree four. Compare against established literature, preserve the same exact input and output contract."
     }
   ],
   "next_unreviewed_id": 4,
   "automatic_work": false,
-  "other_repositories_modified": false
+  "other_repositories_modified": false,
+  "wheel": {
+    "method": "WHEEL.md",
+    "completed_turns": 1,
+    "last_result": "investigations/FB-003/RESULT.md",
+    "next": "FB-004"
+  }
 }
