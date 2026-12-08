@@ -1,0 +1,11 @@
+# FLIPBOOK solver (research prototype)
+
+Input JSON: `{"n":4,"clauses":[[0,1,2],[0,1,3]],"pins":[[0,0]]}`. A clause is a positive not-all-equal triple of three distinct zero-based variable IDs. Pins are optional, unique absolute variable-color pairs.
+
+```sh
+echo '{"n":4,"clauses":[[0,1,2],[0,1,3]],"pins":[[0,0]]}' | node solver/cli.cjs A
+```
+
+Arms A: ordinary DPLL (default); B: signed pin/binary reduction and articulation decomposition, then DPLL; C: B plus bounded matching/parity-cycle attempts. Optional second argument is a deterministic work budget (default 120000). Output YES/NO/UNKNOWN, witness for YES, original-input verification, phase work counters and diagnostic counts. UNKNOWN is a cap exit, not a negative answer. No external dependencies.
+
+The work metric is an explicit event proxy, not time or machine instructions. The cycle search is a bounded enumeration, not an implementation of the known polynomial even-directed-cycle algorithm. Recursion depth and very large inputs are not production hardened. See [frozen protocol](../investigations/FB-011/PROTOCOL.md). Initial smoke tests exercised a pinned K4 instance, empty formula and cap-one behavior for all arms; mixed-cohort results will be published separately.
