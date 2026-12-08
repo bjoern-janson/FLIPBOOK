@@ -41,6 +41,10 @@ The two new investigations use deliberately simplified finite coding models. Eac
 
 - **[FB-013](investigations/FB-013/RESULT.md)** — exact live-search cube frontier, checked on 6,192 small tests (3,973 pauses, 5,871 cubes, 49,424 root-domain assignments, no lost solutions/overlap). On 221 fresh/calibration inputs, A/U/TA resolve 210, B/RB 217, TB 213. TB uses 1.143 times RB all-cap work and loses four of its resolutions without gains. Readback reproduced all four data files. Restart dominates this transfer on the cohort; no permanent transfer. Pin contraction can change quotient block structure and repeated cube solves duplicate work. Established cube-and-conquer/inprocessing calibration; no general speed or novelty claim.
 
+## Conceptual notebook
+
+- [December 9 — Taste, geometry and opportunity](notebook/2026-12-09-taste-geometry-and-opportunity.md): chronological cross-project whiteboard, from accumulated geometry and architectural bottlenecks to context-dependent value, talent scouting for computation, and the correction that experience need not be necessary. Includes an explicitly unverified report awaiting source/raw evidence. Speculation, not a numbered investigation; no change to the scientific checkpoint.
+
 ## Scientific contract
 
 - Distinguish an indexed page, a read page, a proposed flip, a proved statement, a finite test, and a novel result. They are not interchangeable.
