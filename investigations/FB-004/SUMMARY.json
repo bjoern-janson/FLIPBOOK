@@ -1,0 +1,87 @@
+{
+  "input_fixtures": 1164,
+  "eligible_small": 459,
+  "eligible_agreement": 459,
+  "eligible_yes": 458,
+  "eligible_no": 1,
+  "eligible_matching_fail": 0,
+  "eligible_closed_owner_fail": 0,
+  "eligible_invalid_witness": 0,
+  "excluded_degree_over_three": 701,
+  "excluded_large": 2,
+  "generated_duplicates": 5,
+  "generated_saturated_components_cases": 16,
+  "generated_with_owner_terminal_scc": 16,
+  "max_small_n": 12,
+  "first_mismatch": null,
+  "contrast": [
+    {
+      "id": "fano-attached",
+      "n": 9,
+      "m": 8,
+      "degree": 4,
+      "exact": "no",
+      "matched": 8,
+      "decision": "no",
+      "terminal_owner_count": 1,
+      "closed_owner": false,
+      "valid": null
+    },
+    {
+      "id": "degree-four-star",
+      "n": 9,
+      "m": 4,
+      "degree": 4,
+      "exact": "yes",
+      "matched": 4,
+      "decision": "yes",
+      "terminal_owner_count": 0,
+      "closed_owner": true,
+      "valid": true
+    },
+    {
+      "id": "compiled-fano",
+      "n": 49,
+      "m": 49,
+      "degree": 3,
+      "exact": "skipped",
+      "matched": 49,
+      "decision": "skipped",
+      "terminal_owner_count": 1,
+      "closed_owner": true,
+      "valid": null
+    },
+    {
+      "id": "compiled-fano-attached",
+      "n": 57,
+      "m": 56,
+      "degree": 4,
+      "exact": "skipped",
+      "matched": 56,
+      "decision": "skipped",
+      "terminal_owner_count": 1,
+      "closed_owner": false,
+      "valid": null
+    }
+  ],
+  "minimal_cores": [
+    {
+      "fixture": "fano",
+      "mask": 127,
+      "vertices": 7,
+      "edges": 7,
+      "all_internal_degree_three": true,
+      "attached": false,
+      "full_degree": 3
+    },
+    {
+      "fixture": "fano-attached",
+      "mask": 127,
+      "vertices": 7,
+      "edges": 7,
+      "all_internal_degree_three": true,
+      "attached": true,
+      "full_degree": 4
+    }
+  ]
+}
