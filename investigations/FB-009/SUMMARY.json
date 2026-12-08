@@ -1,0 +1,422 @@
+{
+  "total": 56931,
+  "expected_yes": 53979,
+  "expected_no": 2952,
+  "slack_eligible": 23997,
+  "slack_failures": 0,
+  "singleton_rejections": 270,
+  "reduced_matchable": 28447,
+  "resolved": 28717,
+  "unresolved": 28214,
+  "resolved_beyond_slack": 4720,
+  "rematching_beyond_slack": 4498,
+  "resolved_yes": 28370,
+  "resolved_no": 347,
+  "wrong": 0,
+  "invalid_lifts": 0,
+  "cohorts": {
+    "4": {
+      "formulas": 16,
+      "cases": 1296,
+      "slack": 936,
+      "resolved": 1284,
+      "unresolved": 12,
+      "beyond": 348
+    },
+    "5": {
+      "formulas": 1024,
+      "cases": 52224,
+      "slack": 22338,
+      "resolved": 26338,
+      "unresolved": 25886,
+      "beyond": 4000
+    },
+    "7": {
+      "formulas": 9,
+      "cases": 3411,
+      "slack": 723,
+      "resolved": 1095,
+      "unresolved": 2316,
+      "beyond": 372
+    }
+  },
+  "foils": {
+    "k4_pairs": [
+      {
+        "ports": [
+          0,
+          1
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      },
+      {
+        "ports": [
+          0,
+          2
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      },
+      {
+        "ports": [
+          0,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      },
+      {
+        "ports": [
+          1,
+          2
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      },
+      {
+        "ports": [
+          1,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      },
+      {
+        "ports": [
+          2,
+          3
+        ],
+        "rows": [
+          {
+            "bits": "00",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          },
+          {
+            "bits": "01",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "10",
+            "exact": true,
+            "decision": "unresolved",
+            "reason": "unmatchable",
+            "slack": false,
+            "valid": null
+          },
+          {
+            "bits": "11",
+            "exact": true,
+            "decision": "yes",
+            "reason": "cycle",
+            "slack": false,
+            "valid": true
+          }
+        ]
+      }
+    ],
+    "k4_triple": [
+      {
+        "bits": "000",
+        "exact": false,
+        "decision": "no",
+        "reason": "singleton",
+        "slack": false,
+        "valid": null
+      },
+      {
+        "bits": "001",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "010",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "011",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "100",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "101",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "110",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": false,
+        "valid": true
+      },
+      {
+        "bits": "111",
+        "exact": false,
+        "decision": "no",
+        "reason": "singleton",
+        "slack": false,
+        "valid": null
+      }
+    ],
+    "eq_pair": [
+      {
+        "bits": "00",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": true,
+        "valid": true
+      },
+      {
+        "bits": "01",
+        "exact": false,
+        "decision": "no",
+        "reason": "cycle",
+        "slack": true,
+        "valid": null
+      },
+      {
+        "bits": "10",
+        "exact": false,
+        "decision": "no",
+        "reason": "cycle",
+        "slack": true,
+        "valid": null
+      },
+      {
+        "bits": "11",
+        "exact": true,
+        "decision": "yes",
+        "reason": "cycle",
+        "slack": true,
+        "valid": true
+      }
+    ],
+    "neq_pair": [
+      {
+        "bits": "00",
+        "exact": false,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "slack": false,
+        "valid": null
+      },
+      {
+        "bits": "01",
+        "exact": true,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "slack": false,
+        "valid": null
+      },
+      {
+        "bits": "10",
+        "exact": true,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "slack": false,
+        "valid": null
+      },
+      {
+        "bits": "11",
+        "exact": false,
+        "decision": "unresolved",
+        "reason": "unmatchable",
+        "slack": false,
+        "valid": null
+      }
+    ]
+  },
+  "first_mismatch": null
+}
