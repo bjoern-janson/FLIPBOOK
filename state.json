@@ -138,8 +138,58 @@
     },
     {
       "id": "FB-008",
+      "status": "completed-exact-block-decomposition",
+      "result": "investigations/FB-008/RESULT.md",
+      "small_exact_checks": 1032,
+      "small_agreement": 1032,
+      "small_fallback_cases": 386,
+      "partition_checks": 1056,
+      "partition_agreement": 1056,
+      "glued_cases": 24,
+      "glued_independent_literal": 6,
+      "glued_agreement": 24,
+      "largest_glued_vertices": 388,
+      "largest_glued_deficiency": 127,
+      "max_local_glued": 7,
+      "positive_lifts": 1046,
+      "invalid_lifts": 0
+    },
+    {
+      "id": "FB-009",
+      "status": "completed-exact-conditional-algorithm",
+      "result": "investigations/FB-009/RESULT.md",
+      "literal_checks": 56931,
+      "slack_eligible": 23997,
+      "slack_failures": 0,
+      "resolved": 28717,
+      "unresolved": 28214,
+      "resolved_beyond_slack": 4720,
+      "wrong": 0,
+      "invalid_lifts": 0
+    },
+    {
+      "id": "FB-010",
+      "status": "completed-exact-representation-improvement",
+      "result": "investigations/FB-010/RESULT.md",
+      "literal_checks": 56931,
+      "paired_with": "FB-009",
+      "old_resolved": 28717,
+      "resolved": 38485,
+      "newly_resolved": 9768,
+      "new_yes": 9178,
+      "new_no": 590,
+      "old_resolved_lost": 0,
+      "unresolved": 18446,
+      "wrong": 0,
+      "invalid_lifts": 0,
+      "subdivision_checks": 38215,
+      "subdivision_disagreements": 0,
+      "polynomial_even_cycle_backend": "known theorem; not implemented"
+    },
+    {
+      "id": "FB-011",
       "status": "proposed",
-      "question": "Can terminal SCCs with at most one externally constrained boundary vertex be eliminated exactly without cutting their internal cycles? Exploit global two-color complement symmetry and the known even-simple-cycle criterion. Preserve every exceptional clause, count every external incidence/pin, compare standard one-vertex separator/CSP decomposition and arbitrary multi-portal cases. Test whether this reduces required feedback cuts; then isolate multi-portal parity coupling."
+      "question": "Build a small exact hybrid interface using signed contraction, complement-symmetric articulation decomposition and ordinary matching checks, with explicit unresolved labels and conventional bounded DPLL fallback. Freeze a mixed cohort containing held-out larger instances and adversarial residuals. Compare against conventional solver with equal budgets, separate preprocessing/decision/witness costs and distinguish certificate coverage from actual runtime. Prioritize whether a failed signed-quotient matching can be repaired through exact structure rather than adding artificial constraints."
     }
   ],
   "next_unreviewed_id": 4,
@@ -147,8 +197,8 @@
   "other_repositories_modified": false,
   "wheel": {
     "method": "WHEEL.md",
-    "completed_turns": 5,
-    "last_result": "investigations/FB-007/RESULT.md",
-    "next": "FB-008"
+    "completed_turns": 8,
+    "last_result": "investigations/FB-010/RESULT.md",
+    "next": "FB-011"
   }
 }

@@ -40,6 +40,18 @@ FB-006 flips a small unmatched-clause count into a counterexample to small-core 
 
 FB-007 changes the representation of the retained core from all color assignments to an active frontier of color obligations. After retaining the exceptional clauses induced by the unmatched clauses and a directed feedback cut, the remainder is a DAG. Process earliest demand first; same-color arrivals merge, contrary arrivals reject, and past vertices cannot reappear. Exact XP bound in d+t. 13,608/13,608 DAG pin comparisons, 1,032/1,032 small full comparisons, 14/14 designed family verdicts, including only three independent full truth tables in the family cohort. The 512-variable ring used 513 frontier calls and four pin trials with a supplied two-vertex cut; this is a designed favorable case, not a general performance claim. The triangle foil defeats independent path reasoning. See [FB-007](investigations/FB-007/RESULT.md).
 
+## Turn 6 — completed
+
+FB-008 replaces cutting all cycles with exact one-variable articulation gluing. A local satisfying coloring can be complemented to match the joint, leaving all clauses true; a forest of individually matchable blocks is decidable even at high global matching deficiency. 1,032 small literal checks (386 marked local exhaustive fallback cases), 24 constructed glued cases, 1,056 partition checks; largest positive 385 vertices / 128 four-variable blocks / 127 unmatched clauses globally. A two-portal equality versus inequality foil is unsatisfiable although both sides separately matchable and satisfiable. See [FB-008](investigations/FB-008/RESULT.md).
+
+## Turn 7 — completed
+
+FB-009 makes relative-color boundary conditions explicit by contracting same-color pins and adding one inequality for the two groups. A matching that leaves all but one pin unowned suffices to retain the owner interface; direct rematching may recover more. 28,717 of 56,931 exact pin queries resolved, 28,214 unresolved, zero wrong verdicts. Three-port K4 admits all pairs but not all triples. See [FB-009](investigations/FB-009/RESULT.md).
+
+## Turn 8 — completed
+
+FB-010 flips FB-009's artificial added inequality into signed identity: one representative carries both relative colors. The matched signed graph reduces its required XOR cycle parity to ordinary even directed cycles by subdivision. Exact dominance theorem and matched finite cohort: 38,485 resolved versus 28,717 before, +9,768 (9,178 yes, 590 no), zero losses or wrong answers, 18,446 residual unresolved. 38,215 direct/subdivision comparisons agree. No polynomial backend implementation, novelty or practical speed claim. See [FB-010](investigations/FB-010/RESULT.md).
+
 ## Next turn
 
-FB-008 (proposed): use existing even-cycle tractability and global color complement symmetry to eliminate terminal SCCs that have no or only one genuine boundary vertex. Prove exact replacement and witness lift, retain all external incidences and exceptional constraints, and test the multi-boundary defeat. Aim to shrink the feedback cut without changing the problem. No automatic task and no change to other projects.
+FB-011 (proposed): compare a small hybrid interface combining these certified reductions against ordinary bounded search on a mixed held-out cohort. Treat failures of matching as residual questions, not impossibility. Separate actual cost from certificate coverage. No new agents, schedule or change to other projects.
